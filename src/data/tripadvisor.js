@@ -142,6 +142,34 @@ ta.kamakura = {
 };
 
 Object.assign(ta, {
+  koya: {
+    date: D, title: 'Koya-san',
+    list: base + 'Attractions-g1121341-Activities-Koya_cho_Ito_gun_Wakayama_Prefecture_Kinki.html',
+    note: 'Okunoin und Danjō Garan stehen im Programm. Die meisten Bewertungen sind von 2015 bis 2019.',
+    items: [
+      { rank: 1, name: 'Okunoin (Friedhof)', prog: true, rating: '4,7', count: '1.319', fee: 'kostenlos', hours: 'rund um die Uhr', url: 'Attraction_Review-g1121341-d324938-Reviews-Koyasan_Okunoin-Koya_cho_Ito_gun_Wakayama_Prefecture_Kinki.html',
+        tips: ['Mit Übernachtung ist der Friedhof morgens oder am späten Nachmittag oft fast leer (2018).', 'Nachts laut einer Bewertung von 2026 überbewertet und sehr kalt. Ende Mai sind die Abende auf ca. 800 m Höhe kühl (Einschätzung).'] },
+      { rank: 2, name: 'Mt. Koya (gesamter Ort)', rating: '4,6', count: '837', url: 'Attractions-g1121341-Activities-Koya_cho_Ito_gun_Wakayama_Prefecture_Kinki.html',
+        tips: ['Sammeleintrag für den ganzen Ort.'] },
+      { rank: 3, name: 'Kongōbu-ji (Ergänzung)', rating: '4,5', count: '523', fee: '¥1.000 (Tourismusportal)', hours: '8:30–17:00, letzter Einlass 16:30', url: 'Attraction_Review-g1121341-d324935-Reviews-Kongobu_ji_Temple-Koya_cho_Ito_gun_Wakayama_Prefecture_Kinki.html',
+        tips: ['Gelobt wird der große Steingarten; nach Kyoto wirkt er für manche wie „einer von vielen“ (2025).', 'Liegt direkt neben dem Garan.'] },
+      { rank: 4, name: 'Danjō Garan', prog: true, rating: '4,6', count: '395', url: 'Attraction_Review-g1121341-d324937-Reviews-Koyasan_Danjo_Garan-Koya_cho_Ito_gun_Wakayama_Prefecture_Kinki.html',
+        tips: ['Gilt als Pflicht, auch nach vielen Tempeln (2025).'] },
+      { rank: 5, name: 'Daimon (Großes Tor)', rating: '4,1', count: '253', url: 'Attraction_Review-g1121341-d2434779-Reviews-Koyasan_Daimon-Koya_cho_Ito_gun_Wakayama_Prefecture_Kinki.html',
+        tips: ['Liegt am anderen Ortsende, der Bus spart Kraft; gegenüber schöner Weitblick (2017).', 'Ein Weg von ca. 1 Std. führt vom roten Torii über den Gipfel nach Nyonindō (2018).'] },
+      { rank: 6, name: 'Reihōkan-Museum', rating: '4,3', count: '166', fee: '¥1.300 (offiziell)', hours: '9–17 Uhr, Einlass bis 30 Min. vor Schluss', url: 'Attraction_Review-g1121341-d1425418-Reviews-Koyasan_Reihokan_Museum-Koya_cho_Ito_gun_Wakayama_Prefecture_Kinki.html',
+        tips: ['Interessante Sammlung, aber teuer und kein Hauptgrund für den Besuch; Fotos sehr eingeschränkt (2017).'] },
+      { rank: 7, name: 'Bahnhof Koyasan (Seilbahn)', rating: '4,1', count: '187', url: 'Attraction_Review-g1121341-d8643027-Reviews-Koyasan_Station-Koya_cho_Ito_gun_Wakayama_Prefecture_Kinki.html',
+        tips: ['Bergstation der Standseilbahn, Anschluss an die Busse im Ort.'] },
+      { rank: 8, name: 'Choishimichi (Pilgerweg)', rating: '4,4', count: '61', url: 'Attraction_Review-g1121341-d1385235-Reviews-Koyasan_Choishimichi-Koya_cho_Ito_gun_Wakayama_Prefecture_Kinki.html',
+        tips: ['Echte Tageswanderung mit steilem Anfang und Ende, unterwegs keine Verpflegung (2017); für das Programm nicht passend.'] },
+      { rank: 9, name: 'Tōrō-dō (Laternenhalle im Okunoin)', prog: true, rating: '4,6', count: '44', hours: 'saisonal', url: 'Attraction_Review-g1121341-d8796963-Reviews-Torodo_Temple-Koya_cho_Ito_gun_Wakayama_Prefecture_Kinki.html',
+        tips: ['Halle mit tausenden Laternen im Okunoin, Teil des Programmbesuchs.'] },
+      { rank: 10, name: 'Ekō-in (Tempelherberge)', rating: '4,6', count: '51', url: 'Attraction_Review-g1121341-d8797330-Reviews-Eko_in_Temple-Koya_cho_Ito_gun_Wakayama_Prefecture_Kinki.html',
+        tips: ['Eine der bekannten Tempelherbergen; Ihr Tempel wird vom Veranstalter bestimmt.'] }
+    ],
+    critic: ['Kälte am Abend und in der Nacht.', 'Teure Unterkünfte.', 'Kongōbu-ji und Reihōkan wirken nach Kyoto weniger spektakulär.', 'Fotoverbote.']
+  },
   okayama: {
     date: D, title: 'Okayama',
     list: base + 'Attractions-g298134-Activities-Okayama_Okayama_Prefecture_Chugoku.html',

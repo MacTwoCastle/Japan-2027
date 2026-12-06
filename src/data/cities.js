@@ -77,6 +77,23 @@ export const cities = [
       { title: 'Tempelübernachtung (Shukubo)', text: 'Ankunft möglichst bis ca. 17 Uhr, Abendessen meist vor 18 Uhr, Einlass abends teils nur bis 22 Uhr. Einfache Ausstattung, Essen vegetarisch (Shojin Ryori).', src: { name: 'Voyapon – Koyasan Temple Stay', url: 'https://voyapon.com/mount-koyasan-japanese-temple-stay/' } }
     ],
     own: []
+    ,
+    free: [
+      { slot: 'Kongōbu-ji (direkt nach dem Garan)', what: 'Haupttempel der Shingon-Schule mit dem großen Steingarten. Eintritt ca. ¥1.000, Sammelticket für mehrere Hallen ca. ¥2.500 (Tourismusportal). Täglich 8:30–17:00, letzter Einlass 16:30.', how: 'Zu Fuß neben dem Garan', time: 'ca. 1 Std.' },
+      { slot: 'Daimon und Weg nach Nyonindō', what: 'Das große Tor am Ortsrand mit Weitblick und kurzem Waldweg. Am schönsten am späten Nachmittag, vor dem Abendessen in der Herberge.', how: 'Bus ab Ortszentrum', time: '1–1,5 Std.' },
+      { slot: 'Reihōkan-Museum (nur bei Interesse)', what: 'Sammlung buddhistischer Kunst. ¥1.300, 9–17 Uhr (offiziell), Fotos stark eingeschränkt.', how: 'Zu Fuß im Zentrum', time: 'ca. 1 Std.' },
+      { slot: 'Okunoin morgens oder abends', what: 'Ergänzung zum Programmbesuch, wenn es fast leer ist. Manche Tempel bieten geführte Nachtrundgänge an, in der Herberge fragen. Abends kühl.', how: 'Zu Fuß', time: '1,5–2 Std.' }
+    ],
+    stay: [
+      'Spätestens gegen 16:30 Uhr im Tempel sein: Das Abendessen gibt es meist um 17:30 Uhr, bei später Ankunft fällt es aus. Jeder Tempel hat eigene Regeln, im Zweifel beim Veranstalter nachfragen.',
+      'Beispiele: Daien-in Check-in ab 15 Uhr, Abendessen 17:30 Uhr. Hōjō-in kein Abendessen nach 18 Uhr. Ekō-in kein Check-in nach 19 Uhr.',
+      'Gepäck nehmen viele Tempel schon vor dem Check-in an, so bleibt Zeit für Ziele vorher.',
+      'Bad: nach Geschlechtern getrennt, Toiletten werden geteilt. Vor dem Einsteigen Seifenreste abspülen, das kleine Handtuch nicht ins Wasser tauchen.',
+      'Nachtruhe: Manche Tempel schließen gegen 21 Uhr. Das Futon legen Gäste abends selbst aus und räumen es morgens weg.',
+      'Morgenandacht ab ca. 6:30–7:00 Uhr, Frühstück danach. Zur Andacht gedeckte Kleidung, nicht im Yukata.',
+      'Essen: vegetarisches Shōjin-ryōri, oft auf Tatami am Boden. Unverträglichkeiten vorher über den Veranstalter melden (Frist ca. 14.04.2027).',
+      'Kleidung (Einschätzung): leicht auszuziehende Schuhe, saubere Socken, warme Schicht (Fleece) für Abend und ungeheizte Hallen. Yukata, Handtücher und Zahnbürste stellt der Tempel meist.'
+    ]
   },
   {
     id: 'kyoto', station: 'kyoto', wiki: 'kyoto', days: [7, 8, 9], nights: 'Nacht 6–7 (25.–27. Mai)',

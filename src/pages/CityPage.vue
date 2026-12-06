@@ -70,6 +70,12 @@
       <div class="small-note" v-if="!city.own.length">Noch leer. Hier kommen später Ihre eigenen Empfehlungen und Notizen hin.</div>
     </div>
 
+    <div class="card" v-if="city.stay">
+      <h3>🏯 Tempelübernachtung</h3>
+      <ul><li v-for="x in city.stay" :key="x">{{ x }}</li></ul>
+      <div class="small-note">Zusammengefasst aus Tempel- und Tourismusseiten (Stand Dezember 2026). Jeder Tempel hat eigene Regeln.</div>
+    </div>
+
     <div class="card" v-if="city.free">
       <h3>🗓️ Vorschläge für die freie Zeit</h3>
       <div class="rec" v-for="f in city.free" :key="f.slot">
@@ -77,7 +83,7 @@
         <div class="rec-x">{{ f.what }}</div>
         <div class="rec-s">Anreise: {{ f.how }} · Zeit: {{ f.time }}</div>
       </div>
-      <div class="small-note">Rangfolge aus Tripadvisor, Anreise und Zeitbedarf sind Einschätzungen. Öffnungs- und Schließtage vorab prüfen (z. B. Shinjuku Gyoen meist montags zu).</div>
+      <div class="small-note">{{ city.id === 'tokyo' ? 'Rangfolge aus Tripadvisor, Anreise und Zeitbedarf sind Einschätzungen. Öffnungs- und Schließtage vorab prüfen (z. B. Shinjuku Gyoen meist montags zu).' : 'Zeitbedarf ist geschätzt, Preise und Zeiten stammen aus Webquellen. Vor Ort prüfen.' }}</div>
     </div>
 
     <div class="card">
