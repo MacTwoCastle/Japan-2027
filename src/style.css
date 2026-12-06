@@ -166,7 +166,7 @@ body { -webkit-tap-highlight-color: transparent; }
 .maplinks { display: flex; gap: 10px; flex-wrap: wrap; }
 .legend { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 4px 20px 6px; font-size: 12px; opacity: .8; }
 .route-day h3 { align-items: center; }
-.rd-badge { flex: 0 0 30px; height: 30px; border-radius: 50%; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 14px; }
+.card h3 > .rd-badge { flex: 0 0 30px; width: 30px; min-width: 30px; max-width: 30px; height: 30px; line-height: 1; border-radius: 50%; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 14px; }
 .rd-title { font-size: 15px; min-width: 0; }
 .tchips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
 .tc { font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px; background: rgba(31,58,95,.12); color: var(--ai); }
@@ -202,3 +202,4 @@ body { -webkit-tap-highlight-color: transparent; }
 .wiki-text { font-size: 14px; line-height: 1.5; white-space: pre-line; }
 .wiki-src { font-size: 11px; opacity: .6; margin-top: 8px; line-height: 1.4; }
 .card.own { border: 2px dashed rgba(212,162,76,.6); }
+.card h3 > .rd-title { white-space: normal; flex: 1 1 0; }

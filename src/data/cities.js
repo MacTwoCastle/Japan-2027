@@ -13,6 +13,7 @@ export const cities = [
       'Atombombenkuppel und Museum im Friedenspark (UNESCO)'
     ],
     recs: [
+      { title: 'Anreise vom Flughafen', text: 'Der Flughafen Hiroshima liegt ca. 50 km außerhalb. Der Limousinenbus zum Bahnhof braucht ca. 45–60 Minuten (Staus möglich).', src: { name: 'Stadt Hiroshima – Anreise', url: 'https://www.city.hiroshima.lg.jp/english/peace/1029869/1009938.html' } },
       { title: 'Atombombenkuppel & Friedenspark', text: 'Gelten in Bewertungsportalen als die wichtigsten Sehenswürdigkeiten der Präfektur. Wochentags ist es meist ruhiger; für das Museum genug Zeit einplanen.', src: { name: 'Trip.com Top-Liste', url: 'https://www.trip.com/toplist/tripbest/hiroshima-prefecture-best-things-to-do-10070014463090' } },
       { title: 'Okonomiyaki essen', text: 'Hiroshima-Style mit Nudeln und Schichtaufbau – ein Muss. Das Willkommensdinner im Programm bietet genau das.', src: { name: 'Reiseprogramm Marco Polo', url: null } }
     ],
@@ -51,6 +52,10 @@ export const cities = [
     recs: [
       { title: 'Korakuen-Garten', text: 'Gilt als einer der drei schönsten Gärten Japans, mit Spazierwegen an Pflaumen- und Kirschhain sowie Teeplantage. Liegt nah am Zentrum – bei freier Zeit am Abend oder Morgen möglich.', src: { name: 'Tripadvisor – Korakuen', url: 'https://www.tripadvisor.com/321203' } },
       { title: 'Burg Okayama', text: 'Die „Krähenburg“ liegt direkt gegenüber dem Garten und wird zusammen mit ihm gern besucht.', src: { name: 'Tripadvisor – Okayama Castle', url: 'https://www.tripadvisor.com/323963' } },
+      { title: 'Naoshima – Anreise', text: 'Von Okayama mit der JR Uno-Linie nach Uno (ca. 50–60 Min., teils Umstieg in Chayamachi), dann Fähre nach Miyanoura (ca. ¥300). Nach Miyanoura fahren die meisten Fähren, nicht nach Honmura.', src: { name: 'Okayama→Naoshima Guide 2026', url: 'https://todolist-japan.com/en/okayama-to-naoshima/' } },
+      { title: 'Naoshima – Museen', text: 'Benesse House Museum ca. 10–18 Uhr täglich, Chichu Art Museum ca. 10–17 Uhr und montags geschlossen (Drittquellen, bitte aktuell prüfen). Chichu hat Zeitfenster-Eintritt, für den Besuch ca. 90 Minuten einplanen; letzter Einlass wohl ca. 15:30. Frühzeitig beim Scout nachfragen, ob reserviert ist.', src: { name: 'Benesse Art Site – Anreise & Programm', url: 'https://benesse-artsite.jp/en/access/' } },
+      { title: 'Himeji – Burg', text: 'Geöffnet meist 9–17 Uhr (letzter Einlass 16 Uhr). Eintritt seit 1. März 2026: Burg ca. ¥2.500 für Gäste ohne Wohnsitz in Himeji, Kombiticket mit Koko-en-Garten ¥2.600. Für Burg und Garten 2,5–3 Std. einplanen; die Treppen im Inneren sind steil, es gibt keinen Aufzug.', src: { name: 'Koko-en Eintritt (offiziell)', url: 'https://www.himeji-machishin.jp/ryokka/kokoen/en/guidance/index.html' } },
+      { title: 'Himeji – Tipp', text: 'Den Koko-en-Garten kann man als Rückweg zum Bahnhof nutzen. Bei Kirschblüte gibt es Wartezeiten, im Mai ist es meist ruhiger.', src: { name: 'Watabi Himeji Guide', url: 'https://watabi.org/en/articles/himeji-castle-guide' } },
       { title: 'Naoshima', text: 'Benesse House Museum (seit 1992) war das erste Museumsgebäude auf der Insel. Ein Tagesausflug reicht, ein Abend dort sei sehr ruhig, wenn die Tagesgäste weg sind.', src: { name: 'Tripadvisor – Okayama-Präfektur', url: 'https://www.tripadvisor.de/Attractions-g298132-Activities-Okayama_Prefecture_Chugoku.html' } }
     ],
     own: []
@@ -108,6 +113,9 @@ export const cities = [
       { title: 'Senso-ji', text: 'Ältester großer buddhistischer Tempel Tokios. Früh am Morgen ist es deutlich leerer.', src: { name: 'Mai-ko Tokyo', url: 'https://mai-ko.com/travel/japan/travel-japan/things-to-do/must-do-tokyo-attractions' } },
       { title: 'Shibuya Sky', text: 'Aussichtsplattform auf dem Shibuya Scramble Square, 360 Grad. Zum Sonnenuntergang schön; Tickets vorab online buchen.', src: { name: 'Mai-ko Tokyo', url: 'https://mai-ko.com/travel/japan/travel-japan/things-to-do/must-do-tokyo-attractions' } },
       { title: 'Kostenloser Blick auf die Kreuzung', text: 'Im Shibuya-Hikari-Gebäude gibt es eine kostenlose, überdachte Aussichtsebene.', src: { name: 'Reiseführer-Recherche', url: 'https://jw-webmagazine.com/tips/things-to-do-in-tokyo/' } },
+      { title: 'Nationalmuseum Ueno', text: 'Meist Di–So 9:30–17 Uhr, montags geschlossen (Fr/Sa teils länger, Quellen uneinig). Eintritt ca. ¥1.000. Mindestens 2–3 Stunden einplanen; ca. 10 Minuten zu Fuß vom Park-Ausgang des JR-Bahnhofs Ueno. Der Besuchstag am 29. Mai 2027 ist ein Samstag, das Museum ist also offen.', src: { name: 'GO TOKYO – Tokyo National Museum', url: 'https://www.gotokyo.org/en/spot/123' } },
+      { title: 'Kamakura – Ablauf', text: 'Großer Buddha (Kotoku-in) ca. 45 Min., Hase-dera ca. 60 Min., Tsurugaoka-Hachimangu-Schrein 60–90 Min. Eintritt Buddha ca. ¥300 (+¥50 fürs Innere), Hase-dera ca. ¥400. Vom Bahnhof Hase (Enoden-Bahn) sind es ca. 5–10 Min. zu Fuß zum Buddha.', src: { name: 'Earth Trekkers – Kamakura', url: 'https://www.earthtrekkers.com/kamakura-day-trip-tokyo' } },
+      { title: 'Kamakura – Anreise', text: 'Von Tokio Station ca. 1 Std. mit der JR Yokosuka-Linie. Die Hauptziele liegen rund um die Bahnhöfe Kita-Kamakura, Kamakura und Hase.', src: { name: 'Japan-Guide Kamakura', url: 'https://japan-guide.com/e/e3115.html' } },
       { title: 'Tsukiji Outer Market', text: 'Feinschmecker-Viertel mit Fokus auf Meeresfrüchte – falls Zeit am Nachmittag bleibt.', src: { name: 'Reiseführer-Recherche', url: 'https://mai-ko.com/travel/japan/travel-japan/things-to-do/must-do-tokyo-attractions' } }
     ],
     own: []

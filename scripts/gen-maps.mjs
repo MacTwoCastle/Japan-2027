@@ -1,4 +1,4 @@
-// Erzeugt Kartenbilder (OpenStreetMap-Kacheln, einmalig geladen) + Overlay-Daten für die PWA.
+// Erzeugt Kartenbilder (OpenStreetMap-Frankreich-Kacheln mit lateinischer Beschriftung, einmalig geladen) + Overlay-Daten für die PWA.
 // Aufruf: node scripts/gen-maps.mjs   (Kacheln werden lokal zwischengespeichert)
 import fs from 'fs';
 import path from 'path';
@@ -6,7 +6,7 @@ import sharp from 'sharp';
 import { places, mapSpec } from '../src/data/schedule.js';
 
 const OUT = 'public/maps';
-const CACHE = process.env.TILE_CACHE || '/tmp/osm-tiles';
+const CACHE = process.env.TILE_CACHE || '/tmp/osmfr-tiles';
 const W = 900, H = 600;               // Ausgabegröße
 const UA = 'JapanTripPWA/1.0 (private, one-time static map generation)';
 fs.mkdirSync(OUT, { recursive: true });
@@ -26,7 +26,7 @@ async function tile(z, x, y) {
   const f = path.join(CACHE, `${z}-${x}-${y}.png`);
   if (fs.existsSync(f)) return fs.readFileSync(f);
   await sleep(700);
-  const r = await fetch(`https://tile.openstreetmap.org/${z}/${x}/${y}.png`, { headers: { 'User-Agent': UA } });
+  const r = await fetch(`https://a.tile.openstreetmap.fr/osmfr/${z}/${x}/${y}.png`, { headers: { 'User-Agent': UA } });
   if (!r.ok) throw new Error(`tile ${z}/${x}/${y}: ${r.status}`);
   const b = Buffer.from(await r.arrayBuffer());
   fs.writeFileSync(f, b);

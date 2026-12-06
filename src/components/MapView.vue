@@ -15,7 +15,7 @@
         </g>
       </svg>
     </div>
-    <div class="map-credit">© OpenStreetMap-Mitwirkende</div>
+    <div class="map-credit">© OpenStreetMap-Mitwirkende · Kacheln: OpenStreetMap Frankreich</div>
   </div>
 </template>
 
@@ -29,7 +29,7 @@ const m = computed(() => maps[props.mapKey]);
 const shown = computed(() => {
   const out = [];
   for (const p of m.value.pts) {
-    const near = out.find(o => Math.hypot(o.x - p.x, o.y - p.y) < 44);
+    const near = out.find(o => Math.hypot(o.x - p.x, o.y - p.y) < 72);
     if (near) near.name += ' · ' + p.name; else out.push({ ...p });
   }
   return out;

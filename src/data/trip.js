@@ -264,6 +264,16 @@ export const infoSections = [
     ]
   },
   {
+    id: 'flughaefen', emoji: '🛫', color: '#2b5876', title: 'Flughäfen in Tokio',
+    items: [
+      'Tokio hat zwei große Flughäfen: Haneda (HND, ca. 15 km vom Zentrum, viele Inlandsflüge) und Narita (NRT, ca. 60 km entfernt, 60–90 Min. ins Zentrum).',
+      'Die Reiseunterlagen nennen den Flughafen nicht. Nach den Flugnummern (durchgeführt von ANA, 787-9, Frankfurt ab 12:10) ist Haneda sehr wahrscheinlich; ANA fliegt Frankfurt–Haneda.',
+      'Auch der Inlandsflug nach Hiroshima (ANA) startet normalerweise in Haneda. Dann bleibt das Umsteigen am selben Flughafen, aber meist mit Wechsel vom Terminal 3 (International) zum Inlandsterminal.',
+      'Offen: Wird das Gepäck bis Hiroshima durchgecheckt? Bei Marco Polo oder ANA nachfragen. Bei Selbst-Check-in ca. 5 Std. Aufenthalt einplanen.',
+      'Rückflug: ANA/Lufthansa ab Haneda, Abflug 09:40 – sehr früher Aufbruch aus dem Hotel.'
+    ]
+  },
+  {
     id: 'unterkunft', emoji: '🛏️', color: '#1b4332', title: 'Unterkünfte',
     items: [
       'Städte: japanische Mittelklassehotels, Zimmer sind meist klein.',

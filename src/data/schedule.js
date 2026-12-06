@@ -1,7 +1,8 @@
 // Orte (für Karten und Luftlinien-Entfernungen)
 export const places = {
   fra:        { name: 'Frankfurt', lat: 50.0379, lon: 8.5622 },
-  tyo:        { name: 'Tokio (Flughafen)', lat: 35.5494, lon: 139.7798 },
+  tyo:        { name: 'Tokio Haneda (HND)', lat: 35.5494, lon: 139.7798 },
+  hiroairport: { name: 'Flughafen Hiroshima', lat: 34.4361, lon: 132.9194 },
   hiroshima:  { name: 'Hiroshima', lat: 34.3979, lon: 132.4753 },
   peace:      { name: 'Friedenspark', lat: 34.3955, lon: 132.4536 },
   miyajimaguchi: { name: 'Miyajimaguchi', lat: 34.3150, lon: 132.3050 },
@@ -47,26 +48,27 @@ export const legs = {
       note: 'Premium Economy, Flugzeit gerechnet inkl. 7 Std. Zeitverschiebung' }
   ],
   2: [
-    { mode: 'flight', from: 'tyo', to: 'hiroshima', dep: '13:45', arr: '15:05', dur: '1 Std. 20 Min.', fix: true, note: 'Economy, Inlandsflug' },
-    { mode: 'train', from: 'hiroshima', to: 'hiroshima', dur: 'ca. 30–60 Min.', note: 'Transfer Flughafen → Hotel (Scout begleitet; Flughafen Hiroshima liegt außerhalb)', noDist: true }
+    { mode: 'flight', from: 'tyo', to: 'hiroairport', dep: '13:45', arr: '15:05', dur: '1 Std. 20 Min.', fix: true, note: 'Economy, Inlandsflug (ANA). Abflug vermutlich ebenfalls Haneda, Terminalwechsel nötig (siehe Infos: Flughäfen)' },
+    { mode: 'train', from: 'hiroairport', to: 'hiroshima', dur: 'ca. 45–60 Min.', note: 'Transfer Flughafen → Hiroshima (Limousinenbus, Flughafen liegt ca. 50 km außerhalb; Scout begleitet)' }
   ],
   3: [
-    { mode: 'train', from: 'hiroshima', to: 'miyajimaguchi', dur: 'ca. 25–30 Min.', note: 'Pendelzug (JR-Linie)' },
-    { mode: 'ferry', from: 'miyajimaguchi', to: 'miyajima', dur: 'ca. 10 Min.', note: 'Fähre nach Miyajima' },
+    { mode: 'train', from: 'hiroshima', to: 'miyajimaguchi', dur: 'ca. 25–30 Min.', note: 'Pendelzug JR Sanyo-Linie, alle ca. 10–15 Min. (Rail Pass gilt)' },
+    { mode: 'ferry', from: 'miyajimaguchi', to: 'miyajima', dur: 'ca. 10 Min.', note: 'JR-Fähre, alle ca. 15 Min. (Rail Pass gilt)' },
     { mode: 'ferry', from: 'miyajima', to: 'miyajimaguchi', dur: 'ca. 10 Min.', note: 'Rückfahrt am Nachmittag' },
     { mode: 'train', from: 'miyajimaguchi', to: 'peace', dur: 'ca. 30–40 Min.', note: 'zurück nach Hiroshima, dann Friedenspark' }
   ],
   4: [
-    { mode: 'shinkansen', from: 'hiroshima', to: 'okayama', dur: 'ca. 40–60 Min.', note: 'Shinkansen (je nach Zugtyp)' },
-    { mode: 'train', from: 'okayama', to: 'uno', dur: 'ca. 1 Std.', note: 'Bummelzug' },
-    { mode: 'ferry', from: 'uno', to: 'naoshima', dur: 'ca. 20 Min.', note: 'Fähre nach Naoshima' },
+    { mode: 'shinkansen', from: 'hiroshima', to: 'okayama', dur: 'ca. 35–60 Min.', note: 'Shinkansen: Nozomi/Mizuho ca. 35 Min. (nicht im Rail Pass), Sakura/Hikari etwas länger' },
+    { mode: 'train', from: 'okayama', to: 'uno', dur: 'ca. 50–60 Min.', note: 'JR Uno-Linie (Rail Pass gilt), teils Umstieg in Chayamachi' },
+    { mode: 'ferry', from: 'uno', to: 'naoshima', dur: 'ca. 20 Min.', note: 'Fähre Uno → Miyanoura (ca. ¥300; Quellen teils 20–40 Min.)' },
     { mode: 'ferry', from: 'naoshima', to: 'uno', dur: 'ca. 20 Min.', note: 'Rückweg am Abend' },
-    { mode: 'train', from: 'uno', to: 'okayama', dur: 'ca. 1 Std.', note: 'Bummelzug zurück' }
+    { mode: 'train', from: 'uno', to: 'okayama', dur: 'ca. 50–60 Min.', note: 'Bahn zurück' }
   ],
   5: [
     { mode: 'shinkansen', from: 'okayama', to: 'himeji', dur: 'ca. 20–30 Min.', note: 'Früher Start, Burg Himeji besichtigen (ca. 2–3 Std.)' },
     { mode: 'shinkansen', from: 'himeji', to: 'osaka', dur: 'ca. 30–60 Min.', note: 'Weiter Richtung Osaka' },
-    { mode: 'train', from: 'osaka', to: 'gokurakubashi', dur: 'ca. 1,5–2 Std.', note: 'Bahn in die Kii-Berge (Nankai-Linie über Namba)' },
+    { mode: 'metro', from: 'osaka', to: 'namba', dur: 'ca. 15–25 Min.', note: 'Umstieg zum Nankai-Bahnhof Namba' },
+    { mode: 'train', from: 'namba', to: 'gokurakubashi', dur: 'ca. 1 Std. 20–30 Min.', note: 'Nankai Limited Express „Koya“ direkt (Regionalzüge bis ca. 2 Std.)' },
     { mode: 'cable', from: 'gokurakubashi', to: 'koya', dur: 'ca. 5 Min.', note: 'Standseilbahn, steil und kurz' }
   ],
   6: [
@@ -74,7 +76,7 @@ export const legs = {
   ],
   7: [
     { mode: 'cable', from: 'koya', to: 'gokurakubashi', dur: 'ca. 5 Min.', note: 'Standseilbahn talwärts' },
-    { mode: 'train', from: 'gokurakubashi', to: 'namba', dur: 'ca. 1,5 Std.', note: 'Nankai-Linie' },
+    { mode: 'train', from: 'gokurakubashi', to: 'namba', dur: 'ca. 1 Std. 20–30 Min.', note: 'Nankai Limited Express „Koya“ (Regionalzüge bis ca. 2 Std.)' },
     { mode: 'train', from: 'namba', to: 'kyoto', dur: 'ca. 1 Std.', note: 'Umsteigen, Weiterfahrt nach Kyoto' }
   ],
   8: [
@@ -83,8 +85,8 @@ export const legs = {
     { mode: 'train', from: 'nishiki', to: 'fushimi', dur: 'ca. 20–30 Min.', note: 'Bahn zum Fushimi-Inari-Schrein (Gipfelweg ca. 2–3 Std. hin und zurück)' }
   ],
   9: [
-    { mode: 'shinkansen', from: 'kyoto', to: 'kamakura', dur: 'ca. 2,5–3,5 Std.', note: 'Shinkansen + Nahverkehr nach Kamakura (Zugfolge legt der Scout fest)' },
-    { mode: 'train', from: 'kamakura', to: 'tokyo', dur: 'ca. 1 Std.', note: 'weiter nach Tokio, Hotel' }
+    { mode: 'shinkansen', from: 'kyoto', to: 'kamakura', dur: 'ca. 3–3,5 Std.', note: 'Hikari Kyoto → Odawara ca. 2 Std. 5–15 Min. (Rail Pass gilt; Nozomi nicht), dann Regionalzug nach Kamakura; Scout legt die Zugfolge fest' },
+    { mode: 'train', from: 'kamakura', to: 'tokyo', dur: 'ca. 1 Std.', note: 'JR Yokosuka-Linie nach Tokio, dann Hotel' }
   ],
   10: [
     { mode: 'metro', from: 'tokyo', to: 'meiji', dur: 'ca. 20–30 Min.', note: 'erste U-Bahn-Fahrt' },
@@ -96,7 +98,7 @@ export const legs = {
     { mode: 'metro', from: 'asakusa', to: 'ueno', dur: 'ca. 10–15 Min.', note: 'weiter zum Nationalmuseum' }
   ],
   12: [
-    { mode: 'metro', from: 'tokyo', to: 'tyo', dur: 'ca. 45–75 Min.', note: 'Metro zum Flughafen, früh am Morgen (Abflug 09:40)' },
+    { mode: 'metro', from: 'tokyo', to: 'tyo', dur: 'ca. 30–50 Min.', note: 'Metro/Bahn nach Haneda, sehr früh am Morgen (Abflug 09:40)' },
     { mode: 'flight', from: 'tyo', to: 'fra', dep: '09:40', arr: '17:25', dur: '14 Std. 45 Min.', fix: true, note: 'Premium Economy, Ankunft am Abend' }
   ]
 };
@@ -179,20 +181,20 @@ export const budget = {
   6: { travel: '–', sight: 'ganztägig, ca. 6–7 Std.' },
   7: { travel: 'ca. 3–3,5 Std.', sight: 'ca. 3 Std. (Kochkurs) + Abend' },
   8: { travel: 'ca. 1–1,5 Std.', sight: 'ganztägig, ca. 7–8 Std.' },
-  9: { travel: 'ca. 3,5–4,5 Std.', sight: 'ca. 2 Std. Kamakura + Abend' },
+  9: { travel: 'ca. 4–4,5 Std.', sight: 'ca. 2–3 Std. Kamakura + Abend' },
   10: { travel: 'ca. 1 Std.', sight: 'ganztägig, ca. 6–7 Std.' },
   11: { travel: 'ca. 1 Std.', sight: 'ca. 5–6 Std.' },
-  12: { travel: 'ca. 1–1,5 Std. + Flug 14 Std. 45 Min.', sight: '–' }
+  12: { travel: 'ca. 0,5–1 Std. + Flug 14 Std. 45 Min.', sight: '–' }
 };
 
 // Karten pro Tag: welche Orte erscheinen (in Reihenfolge), Linien aus legs
 export const mapSpec = {
   overview: ['hiroshima', 'okayama', 'koya', 'kyoto', 'tokyo'],
   1: ['fra', 'tyo'],
-  2: ['tyo', 'hiroshima'],
+  2: ['tyo', 'hiroairport', 'hiroshima'],
   3: ['hiroshima', 'miyajimaguchi', 'miyajima'],
   4: ['hiroshima', 'okayama', 'uno', 'naoshima'],
-  5: ['okayama', 'himeji', 'osaka', 'gokurakubashi', 'koya'],
+  5: ['okayama', 'himeji', 'osaka', 'namba', 'gokurakubashi', 'koya'],
   6: ['garan', 'okunoin'],
   7: ['koya', 'gokurakubashi', 'namba', 'kyoto'],
   8: ['kyoto', 'kinkakuji', 'nishiki', 'fushimi'],
