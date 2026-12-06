@@ -60,7 +60,7 @@ export const legs = {
   4: [
     { mode: 'shinkansen', from: 'hiroshima', to: 'okayama', dur: 'ca. 35–60 Min.', note: 'Shinkansen: Nozomi/Mizuho ca. 35 Min. (nicht im Rail Pass), Sakura/Hikari etwas länger' },
     { mode: 'train', from: 'okayama', to: 'uno', dur: 'ca. 50–60 Min.', note: 'JR Uno-Linie (Rail Pass gilt), teils Umstieg in Chayamachi' },
-    { mode: 'ferry', from: 'uno', to: 'naoshima', dur: 'ca. 20 Min.', note: 'Fähre Uno → Miyanoura (ca. ¥300; Quellen teils 20–40 Min.)' },
+    { mode: 'ferry', from: 'uno', to: 'naoshima', dur: 'ca. 20 Min.', note: 'Fähre Uno → Miyanoura (¥370; Quellen teils 20–40 Min.)' },
     { mode: 'ferry', from: 'naoshima', to: 'uno', dur: 'ca. 20 Min.', note: 'Rückweg am Abend' },
     { mode: 'train', from: 'uno', to: 'okayama', dur: 'ca. 50–60 Min.', note: 'Bahn zurück' }
   ],

@@ -141,4 +141,91 @@ ta.kamakura = {
   ]
 };
 
+Object.assign(ta, {
+  okayama: {
+    date: D, title: 'Okayama',
+    list: base + 'Attractions-g298134-Activities-Okayama_Okayama_Prefecture_Chugoku.html',
+    note: 'Kōrakuen und Burg liegen nebeneinander, sie sind die einzigen Top-Ziele in der Stadt. Die meisten Bewertungen sind von 2014 bis 2018.',
+    items: [
+      { rank: 1, name: 'Kōrakuen-Garten', rating: '4,4', count: '1.763', fee: '¥500 (laut Bewertung)', url: 'Attraction_Review-g298134-d321203-Reviews-Okayama_Korakuen_Garden-Okayama_Okayama_Prefecture_Chugoku.html',
+        tips: ['Ca. 20 Min. zu Fuß vom Bahnhof; großer, ruhiger Garten mit Blick auf die Burg.', 'Im Oktober 2026 laut Bewertung nicht überlaufen.'] },
+      { rank: 2, name: 'Burg Okayama', rating: '3,8', count: '1.195', fee: 'Museum ca. 3 € (laut Bewertung)', url: 'Attraction_Review-g298134-d323963-Reviews-Okayama_Castle-Okayama_Okayama_Prefecture_Chugoku.html',
+        tips: ['Ca. 15 Min. vom Bahnhof mit Straßenbahn und kurzem Fußweg; oben Rundblick über die Stadt.', 'Beschriftungen meist nur japanisch.'] },
+      { rank: 3, name: 'Kibitsu-Schrein', rating: '4,3', count: '384', fee: 'kostenlos', url: 'Attraction_Review-g298134-d1384496-Reviews-Kibitsu_Shrine-Okayama_Okayama_Prefecture_Chugoku.html',
+        tips: ['Langer Holzkorridor, daneben üben oft Bogenschützen (Bewertung von 2017).'] },
+      { rank: 4, name: 'Inujima Seirensho Museum', rating: '4,5', count: '100', url: 'Attraction_Review-g298134-d1849634-Reviews-Inujima_Seirensho_Museum-Okayama_Okayama_Prefecture_Chugoku.html',
+        tips: ['Liegt auf einer Insel; für das Programm eher nicht realistisch.'] },
+      { rank: 5, name: 'Inujima (Insel)', rating: '4,6', count: '49', url: 'Attraction_Review-g298134-d6963521-Reviews-Inujima-Okayama_Okayama_Prefecture_Chugoku.html',
+        tips: ['Laut Bewertung ruhiger als Naoshima.'] },
+      { rank: 6, name: 'AEON Mall Okayama', rating: '4,1', count: '431', fee: 'kostenlos', url: 'Attraction_Review-g298134-d7356263-Reviews-AEON_MALL_Mall_Okayama-Okayama_Okayama_Prefecture_Chugoku.html',
+        tips: ['Großes Einkaufszentrum am Bahnhof, bei Regen eine Alternative.'] },
+      { rank: 7, name: 'Straßenbahn Okayama', rating: '4,0', count: '319', url: 'Attraction_Review-g298134-d8359096-Reviews-Okayama_Electric_Tramway_Tram_System-Okayama_Okayama_Prefecture_Chugoku.html',
+        tips: ['Kurzer Takt; passende Münzen bereithalten (Bewertung von 2018).'] },
+      { rank: 8, name: 'Kibitsuhiko-Schrein', rating: '4,1', count: '164', fee: 'kostenlos', url: 'Attraction_Review-g298134-d1384494-Reviews-Kibitsuhiko_Shrine-Okayama_Okayama_Prefecture_Chugoku.html',
+        tips: ['Ruhiger Schrein, wird oft mit dem Kibitsu-Schrein kombiniert.'] },
+      { rank: 9, name: 'Momotarō-Statue', rating: '3,6', count: '304', fee: 'kostenlos', url: 'Attraction_Review-g298134-d8542987-Reviews-Momotaro_Statue-Okayama_Okayama_Prefecture_Chugoku.html',
+        tips: ['Eher unspektakulär, liegt aber direkt am Bahnhof.'] },
+      { rank: 10, name: 'Yumeji-Kunstmuseum', rating: '4,2', count: '66', url: 'Attraction_Review-g298134-d323964-Reviews-Yumeji_Art_Museum_Yumeji_Kyodo_Bijutsukan-Okayama_Okayama_Prefecture_Chugoku.html',
+        tips: ['Kleines Museum zum Künstler Yumeji Takehisa.'] }
+    ],
+    critic: ['Fast nur japanische Beschriftung in der Burg.', 'Die Momotarō-Statue ist eher unspektakulär.', 'Der Nishigawa-Kanal ist klein (Bewertungen von 2016/2017).']
+  },
+  naoshima: {
+    date: D, title: 'Naoshima',
+    list: base + 'Attractions-g1121428-Activities-Naoshima_cho_Kagawa_gun_Kagawa_Prefecture_Shikoku.html',
+    note: 'Naoshima ist im Programm als freie Zeit eingeplant. Die meisten Bewertungen sind von 2016 bis 2019. Preise von Chichu und Fähre stammen von den offiziellen Betreibern.',
+    items: [
+      { rank: 1, name: 'Chichu Art Museum', rating: '4,2', count: '880', dur: 'ca. 1,5–2 Std. (laut Bewertung)', fee: '¥2.500 werktags / ¥2.700 Wochenende, online', hours: '10–17 Uhr, letzter Einlass 16 Uhr; montags zu', url: 'Attraction_Review-g1121428-d598766-Reviews-Chichu_Art_Museum-Naoshima_cho_Kagawa_gun_Kagawa_Prefecture_Shikoku.html',
+        tips: ['Nur Monet, Turrell und De Maria plus die Architektur von Tadao Ando; fester Rundweg, bei manchen Werken Schuhe ausziehen.', 'Online-Ticket mit fester Uhrzeit nötig, pünktlich zum Einlass da sein. Foto- und Skizzenverbot.'] },
+      { rank: 2, name: 'Benesse House Museum', rating: '4,2', count: '451', fee: '¥1.300 (laut Bewertung)', url: 'Attraction_Review-g1121428-d1867097-Reviews-Benesse_House_Museum-Naoshima_cho_Kagawa_gun_Kagawa_Prefecture_Shikoku.html',
+        tips: ['Online vorab buchen (Bewertung von November 2026).', 'Die Galerien im Hotelgebäude sind anfangs schwer zu finden; der gelbe Kürbis steht am Pier.'] },
+      { rank: 3, name: 'Art House Project', rating: '4,2', count: '382', url: 'Attraction_Review-g1121428-d1867094-Reviews-Art_House_Project-Naoshima_cho_Kagawa_gun_Kagawa_Prefecture_Shikoku.html',
+        tips: ['Umgebaute Häuser im Dorf Honmura; nur das Werk „Kinza“ braucht eine Buchung.'] },
+      { rank: 4, name: 'Naoshima Bath', rating: '4,2', count: '211', url: 'Attraction_Review-g1121428-d1822318-Reviews-Naoshima_Bath-Naoshima_cho_Kagawa_gun_Kagawa_Prefecture_Shikoku.html',
+        tips: ['Öffentliches Bad als Kunstwerk.'] },
+      { rank: 5, name: 'Lee Ufan Museum', rating: '3,8', count: '229', url: 'Attraction_Review-g1121428-d3579484-Reviews-Lee_Ufan_Art_Museun-Naoshima_cho_Kagawa_gun_Kagawa_Prefecture_Shikoku.html',
+        tips: ['Das Fahrrad etwa 300 m vor dem Museum abstellen; es gibt steile Hügel.'] },
+      { rank: 6, name: 'Roter Kürbis', rating: '4,2', count: '150', fee: 'kostenlos', url: 'Attraction_Review-g1121428-d10281898-Reviews-Akakabocha-Naoshima_cho_Kagawa_gun_Kagawa_Prefecture_Shikoku.html',
+        tips: ['Laut Bewertung voll und kleiner als erwartet (Touristenfalle).'] },
+      { rank: 7, name: 'Gelber Kürbis', rating: '4,2', count: '10', url: 'Attraction_Review-g1121428-d20153905-Reviews-Yellow_Pumpkin-Naoshima_cho_Kagawa_gun_Kagawa_Prefecture_Shikoku.html',
+        tips: ['Steht am Pier, das klassische Naoshima-Foto.'] },
+      { rank: 8, name: 'Ando Museum', rating: '3,5', count: '182', dur: '20–30 Min.', fee: '¥500 (Stand 2016)', url: 'Attraction_Review-g1121428-d4561321-Reviews-Ando_Museum-Naoshima_cho_Kagawa_gun_Kagawa_Prefecture_Shikoku.html',
+        tips: ['Laut einer Bewertung (2016) lohnt der Eintritt nicht.'] },
+      { rank: 9, name: 'Naoshima Pavilion', rating: '3,8', count: '75', fee: 'kostenlos', url: 'Attraction_Review-g1121428-d10281911-Reviews-Naoshima_Pavillion-Naoshima_cho_Kagawa_gun_Kagawa_Prefecture_Shikoku.html',
+        tips: ['Kleine Installation am Hafen.'] },
+      { rank: 10, name: 'Fähre Uno–Miyanoura (Shikoku Kisen)', rating: '4,2', count: '36', dur: 'ca. 15–20 Min. Überfahrt', fee: '¥370 (offiziell, seit 01.02.2026)', url: 'Attraction_Review-g1121428-d10253720-Reviews-Shikokukisen-Naoshima_cho_Kagawa_gun_Kagawa_Prefecture_Shikoku.html',
+        tips: ['Keine Reservierung möglich, mit Puffer zum Hafen planen; bei Seegang Ausfälle möglich.'] }
+    ],
+    critic: ['Chichu: teuer, strenge Regeln, kontrollierter Rundgang, wenige Werke; im Café Plastikgeschirr und volle Tische.', 'Benesse House: schwer zu orientieren.', 'Touristenfallen: Ando Museum und der rote Kürbis (voll, kleiner als erwartet).']
+  },
+  himeji: {
+    date: D, title: 'Himeji',
+    list: base + 'Attractions-g298191-Activities-Himeji_Hyogo_Prefecture_Kinki.html',
+    note: 'Die Burg steht im Programm. Preis und Öffnungszeiten der Burg stehen nicht in der Übersicht, siehe Empfehlungen oben.',
+    items: [
+      { rank: 1, name: 'Burg Himeji', prog: true, rating: '4,5', count: '5.638', url: 'Attraction_Review-g298191-d320231-Reviews-Himeji_Castle-Himeji_Hyogo_Prefecture_Kinki.html',
+        tips: ['Steile Holztreppen im Inneren.', 'Eine Bewertung von Mai 2026 lobt die kostenlose Burgführung auf Englisch und Deutsch (knapp 2 Std.).'] },
+      { rank: 2, name: 'Kōko-en', rating: '4,4', count: '1.176', url: 'Attraction_Review-g298191-d550724-Reviews-Koko_en-Himeji_Hyogo_Prefecture_Kinki.html',
+        tips: ['Direkt neben der Burg; laut Bewertung (2023) im Burgticket enthalten, bitte prüfen.'] },
+      { rank: 3, name: 'Shoshazan Engyōji', rating: '4,6', count: '470', dur: 'ca. 2 Std. vor Ort', url: 'Attraction_Review-g298191-d1758804-Reviews-Shoshazan_Engyoji-Himeji_Hyogo_Prefecture_Kinki.html',
+        tips: ['Ca. 30 Min. mit dem Bus ab Bahnhof; Seilbahn etwa alle 15 Min.', 'Drehort von „The Last Samurai“; im Oktober 2025 sehr leer. Für das Programm eher zu groß.'] },
+      { rank: 4, name: 'Wandern am Mt. Shosha', rating: '4,4', count: '115', url: 'Attraction_Review-g298191-d550722-Reviews-Mt_Shosha_hiking-Himeji_Hyogo_Prefecture_Kinki.html',
+        tips: ['Alternative zur Seilbahn.'] },
+      { rank: 5, name: 'Shoshazan-Seilbahn', rating: '4,0', count: '195', dur: 'Fahrt ca. 5 Min.', url: 'Attraction_Review-g298191-d5484639-Reviews-Shoshazan_Ropeway-Himeji_Hyogo_Prefecture_Kinki.html',
+        tips: ['Fahrt dauert ca. 5 Min.'] },
+      { rank: 6, name: 'Taiyo Park', rating: '4,0', count: '125', url: 'Attraction_Review-g298191-d2251049-Reviews-Taiyo_Park-Himeji_Hyogo_Prefecture_Kinki.html',
+        tips: ['Touristenfalle: Das Schloss ist laut Bewertung innen enttäuschend.'] },
+      { rank: 7, name: 'Japan Toy Museum', rating: '4,3', count: '38', url: 'Attraction_Review-g298191-d550723-Reviews-Japan_Toy_Museum-Himeji_Hyogo_Prefecture_Kinki.html',
+        tips: ['Laut Bewertung (2013) mittwochs normal geschlossen.'] },
+      { rank: 8, name: 'Otemae-Straße', rating: '3,9', count: '358', fee: 'kostenlos', url: 'Attraction_Review-g298191-d6652312-Reviews-Otemae_Street-Himeji_Hyogo_Prefecture_Kinki.html',
+        tips: ['Fußweg vom Bahnhof zur Burg mit direktem Blick auf das Schloss.'] },
+      { rank: 9, name: 'Hiromine-Schrein', rating: '4,0', count: '46', url: 'Attraction_Review-g298191-d944999-Reviews-Hiromine_Shrine-Himeji_Hyogo_Prefecture_Kinki.html',
+        tips: ['Kleiner Schrein in der Nähe der Burg.'] },
+      { rank: 10, name: 'Aussichtsdeck am Bahnhof', rating: '3,9', count: '159', fee: 'kostenlos', url: 'Attraction_Review-g298191-d6684584-Reviews-Viewing_Deck_Himeji_Station_Square-Himeji_Hyogo_Prefecture_Kinki.html',
+        tips: ['Zugig, ohne Sitzplätze; der Blick von unten ist kaum schlechter.'] }
+    ],
+    critic: ['Die Burg ist bei Regen enttäuschend (eine Bewertung, 2013).', 'Das Aussichtsdeck ist zugig, ohne Sitzplätze.', 'Touristenfalle: Taiyo Park.']
+  }
+});
+
 export const taUrl = it => base + it.url;

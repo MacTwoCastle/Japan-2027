@@ -26,7 +26,7 @@ export const sights = {
   okayama: [
     { key: 'naoshima', wiki: 'naoshima', title: 'Naoshima', when: 'Tag 4 · Kunstinsel',
       text: 'Die Insel ist bekannt für moderne Kunst in ruhiger Landschaft, etwa das Benesse House, das Chichu Art Museum und die gelb gepunktete Kürbisskulptur am Wasser. Das Programm sieht einen gemeinsamen Spaziergang vor, danach frei: Museen oder Sandstrand.',
-      facts: ['Fähre ab Uno ca. 20 Minuten', 'Chichu montags geschlossen (Drittquellen, prüfen)'] },
+      facts: ['Fähre Uno–Miyanoura ca. 15–20 Minuten, ¥370, keine Reservierung', 'Chichu: Online-Ticket mit fester Uhrzeit nötig; montags geschlossen (Inseltag ist Samstag)'] },
     { key: 'himeji', wiki: 'himeji', title: 'Burg Himeji', when: 'Tag 5 · früh am Morgen',
       text: 'Die „Burg des Weißen Reihers“ ist Japans besterhaltene Burg und UNESCO-Welterbe. Die Anlage ist ein Labyrinth aus Wegen, Toren und steilen Holztreppen. Gute Schuhe ohne Absätze und Zeit für die Treppen sind sinnvoll.',
       facts: ['Ca. 2,5–3 Stunden mit Garten', 'Kein Aufzug, steile Treppen'] }

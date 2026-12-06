@@ -369,6 +369,8 @@ export const checklists = [
       'Online-Check-in Flug',
       'Reiseunterlagen (PDF) offline aufs iPhone laden',
       'PWA auf Home-Bildschirm installieren und offline testen',
+      'Naoshima: beim Scout/Marco Polo klären, ob Chichu-Tickets reserviert sind (Online-Ticket mit fester Uhrzeit)',
+      'Fährzeiten Uno–Miyanoura kurz vor der Reise prüfen (Shikoku Kisen)',
       'Koffer messen (max. 160 cm Summe)',
       'Wohnung/Post organisieren'
     ]

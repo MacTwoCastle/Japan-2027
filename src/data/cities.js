@@ -38,7 +38,7 @@ export const cities = [
     own: []
   },
   {
-    id: 'okayama', station: 'okayama', wiki: 'okayama', days: [4, 5], nights: 'Nacht 3 (22.–23. Mai)',
+    id: 'okayama', station: 'okayama', wiki: 'okayama', days: [4, 5], taExtra: ['naoshima', 'himeji'], nights: 'Nacht 3 (22.–23. Mai)',
     tagline: 'Garten, Burg und Kunstinsel',
     extras: [
       { wiki: 'naoshima', title: 'Naoshima (Kunstinsel)', blurb: 'Programmpunkt am 22. Mai: Museumsinsel mit moderner Kunst, Spaziergang erst gemeinsam, dann frei – Museen oder Sandstrand.' },
@@ -52,8 +52,8 @@ export const cities = [
     recs: [
       { title: 'Korakuen-Garten', text: 'Gilt als einer der drei schönsten Gärten Japans, mit Spazierwegen an Pflaumen- und Kirschhain sowie Teeplantage. Liegt nah am Zentrum – bei freier Zeit am Abend oder Morgen möglich.', src: { name: 'Tripadvisor – Korakuen', url: 'https://www.tripadvisor.com/321203' } },
       { title: 'Burg Okayama', text: 'Die „Krähenburg“ liegt direkt gegenüber dem Garten und wird zusammen mit ihm gern besucht.', src: { name: 'Tripadvisor – Okayama Castle', url: 'https://www.tripadvisor.com/323963' } },
-      { title: 'Naoshima – Anreise', text: 'Von Okayama mit der JR Uno-Linie nach Uno (ca. 50–60 Min., teils Umstieg in Chayamachi), dann Fähre nach Miyanoura (ca. ¥300). Nach Miyanoura fahren die meisten Fähren, nicht nach Honmura.', src: { name: 'Okayama→Naoshima Guide 2026', url: 'https://todolist-japan.com/en/okayama-to-naoshima/' } },
-      { title: 'Naoshima – Museen', text: 'Benesse House Museum ca. 10–18 Uhr täglich, Chichu Art Museum ca. 10–17 Uhr und montags geschlossen (Drittquellen, bitte aktuell prüfen). Chichu hat Zeitfenster-Eintritt, für den Besuch ca. 90 Minuten einplanen; letzter Einlass wohl ca. 15:30. Frühzeitig beim Scout nachfragen, ob reserviert ist.', src: { name: 'Benesse Art Site – Anreise & Programm', url: 'https://benesse-artsite.jp/en/access/' } },
+      { title: 'Naoshima – Anreise', text: 'Von Okayama mit der JR Uno-Linie nach Uno (ca. 50–60 Min., teils Umstieg in Chayamachi), dann Fähre nach Miyanoura (¥370 seit 01.02.2026, nicht reservierbar, mit Puffer planen). Nach Miyanoura fahren die meisten Fähren, nicht nach Honmura.', src: { name: 'Okayama→Naoshima Guide 2026', url: 'https://todolist-japan.com/en/okayama-to-naoshima/' } },
+      { title: 'Naoshima – Museen', text: 'Chichu Art Museum: 10–17 Uhr, letzter Einlass 16 Uhr, Ruhetag montags (Ihr Inseltag ist Samstag, 22. Mai). Eintritt nur mit Online-Ticket für feste Uhrzeit, werktags ¥2.500, am Wochenende ¥2.700. Ist es ausverkauft, gibt es vor Ort keine Tickets. Ca. 90 Minuten einplanen, Fotos verboten. Beim Scout nachfragen, ob reserviert ist; den Slot nicht direkt nach der ersten Fähre legen.', src: { name: 'Benesse Art Site – Chichu', url: 'https://benesse-artsite.jp/en/art/chichu.html' } },
       { title: 'Himeji – Burg', text: 'Geöffnet meist 9–17 Uhr (letzter Einlass 16 Uhr). Eintritt seit 1. März 2026: Burg ca. ¥2.500 für Gäste ohne Wohnsitz in Himeji, Kombiticket mit Koko-en-Garten ¥2.600. Für Burg und Garten 2,5–3 Std. einplanen; die Treppen im Inneren sind steil, es gibt keinen Aufzug.', src: { name: 'Koko-en Eintritt (offiziell)', url: 'https://www.himeji-machishin.jp/ryokka/kokoen/en/guidance/index.html' } },
       { title: 'Himeji – Tipp', text: 'Den Koko-en-Garten kann man als Rückweg zum Bahnhof nutzen. Bei Kirschblüte gibt es Wartezeiten, im Mai ist es meist ruhiger.', src: { name: 'Watabi Himeji Guide', url: 'https://watabi.org/en/articles/himeji-castle-guide' } },
       { title: 'Naoshima', text: 'Benesse House Museum (seit 1992) war das erste Museumsgebäude auf der Insel. Ein Tagesausflug reicht, ein Abend dort sei sehr ruhig, wenn die Tagesgäste weg sind.', src: { name: 'Tripadvisor – Okayama-Präfektur', url: 'https://www.tripadvisor.de/Attractions-g298132-Activities-Okayama_Prefecture_Chugoku.html' } }
