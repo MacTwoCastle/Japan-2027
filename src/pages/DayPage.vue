@@ -16,6 +16,32 @@
       <div style="font-size:15px;line-height:1.5">{{ day.summary }}</div>
     </div>
 
+    <div class="card">
+      <h3>🕒 Zeiten &amp; Tagesablauf</h3>
+      <div class="budget">
+        <div><span>Reisezeit</span><b>{{ budget[day.id].travel }}</b></div>
+        <div><span>Sightseeing</span><b>{{ budget[day.id].sight }}</b></div>
+      </div>
+      <div class="slot" v-for="s in slots[day.id]" :key="s.t + s.txt" :class="s.kind">
+        <div class="st">{{ s.t }}</div>
+        <div class="sx">{{ KIND[s.kind] }} {{ s.txt }}</div>
+      </div>
+      <div class="small-note">Feste Uhrzeiten nur bei Flügen (Reisebestätigung). Alle anderen Zeiten sind Richtwerte aus dem Programm und dem Fahrplan; der Scout legt die Details vor Ort fest.</div>
+    </div>
+
+    <div class="card">
+      <h3>🧭 Strecken</h3>
+      <LegList :legs="legs[day.id]" />
+    </div>
+
+    <div class="card" :style="{ '--dot': stations[day.station].grad[0] }">
+      <h3>🗺️ Karte</h3>
+      <MapView :map-key="day.id" :legs="legs[day.id]" />
+      <div class="maplinks" v-if="day.map">
+        <a class="btn-map external" :href="mapsUrl(day.map)" target="_blank" rel="noopener">Apple Karten</a>
+      </div>
+    </div>
+
     <div class="card" :style="{ '--dot': stations[day.station].grad[0] }">
       <h3>✨ Highlights</h3>
       <ul><li v-for="h in day.highlights" :key="h">{{ h }}</li></ul>
@@ -26,11 +52,15 @@
       <ul><li v-for="t in day.tips" :key="t">{{ t }}</li></ul>
     </div>
 
+    <div class="card" v-if="city">
+      <h3>🏙️ Mehr zur Stadt</h3>
+      <a class="btn-map" :href="`/city/${city.id}/`">{{ stations[city.station].kanji }} {{ stations[city.station].name }} ansehen</a>
+    </div>
+
     <div class="card">
       <h3>🛏️ Übernachtung</h3>
       <div style="font-size:15px">{{ day.overnight }}</div>
       <div style="font-size:13px;opacity:.6;margin-top:4px" v-if="day.id !== 1 && day.id !== 12">Hotelname: siehe privates Reise-PDF / Reiseunterlagen</div>
-      <a v-if="day.map" class="btn-map external" :href="mapsUrl(day.map)" target="_blank" rel="noopener">🗺️ In Karten öffnen</a>
     </div>
 
     <div class="daynav">
@@ -42,10 +72,16 @@
 
 <script setup>
 import { days, stations } from '../data/trip.js';
+import { legs, slots, budget } from '../data/schedule.js';
+import { cities } from '../data/cities.js';
 import { gradient, longDate, mapsUrl, MEAL } from '../utils.js';
+import LegList from '../components/LegList.vue';
+import MapView from '../components/MapView.vue';
 
 const props = defineProps({ f7route: Object });
 const day = days.find(d => String(d.id) === props.f7route.params.id) || days[0];
 const prev = days.find(d => d.id === day.id - 1);
 const next = days.find(d => d.id === day.id + 1);
+const city = cities.find(c => c.station === day.station) || null;
+const KIND = { travel: '🚆', tour: '📍', free: '☕', meal: '🍽️', rest: '😴' };
 </script>

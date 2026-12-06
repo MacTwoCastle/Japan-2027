@@ -1,0 +1,99 @@
+<template>
+  <f7-page>
+    <f7-navbar :title="stations[city.station].name" back-link="Zurück" />
+    <div class="city-hero" :style="{ background: gradient(city.station) }">
+      <div class="cc-img" v-if="w.img" :style="{ backgroundImage: `url(${base}${w.img.src})` }"></div>
+      <div class="cc-shade"></div>
+      <div class="cc-body">
+        <div class="cc-k">{{ stations[city.station].kanji }}</div>
+        <h1>{{ stations[city.station].name }}</h1>
+        <div class="cc-t">{{ city.tagline }}</div>
+        <div class="cc-m">{{ city.nights }}</div>
+      </div>
+    </div>
+    <div class="img-credit" v-if="w.img">
+      Bild: <a class="external" :href="w.img.page" target="_blank" rel="noopener">{{ w.img.author }}</a>, {{ w.img.license }} (Wikimedia Commons)
+    </div>
+
+    <div class="card">
+      <h3>📘 Aus den Reiseunterlagen</h3>
+      <ul><li v-for="x in city.docs" :key="x">{{ x }}</li></ul>
+    </div>
+
+    <div class="card">
+      <h3>📅 Tage in {{ stations[city.station].name }}</h3>
+      <a v-for="d in cityDays" :key="d.id" class="mini-day" :href="`/day/${d.id}/`">
+        <span class="md-d" :style="{ background: gradient(d.station) }">{{ parts(d.date).day }}.{{ parts(d.date).mon }}</span>
+        <span class="md-t">Tag {{ d.id }}: {{ d.title }}</span>
+        <span class="md-c">›</span>
+      </a>
+    </div>
+
+    <div class="card">
+      <h3>🗺️ Karte</h3>
+      <MapView :map-key="mapKey" :legs="legs[mapKey]" />
+      <div class="maplinks">
+        <a class="btn-map external" :href="pinUrl(pin)" target="_blank" rel="noopener">Apple Karten</a>
+      </div>
+    </div>
+
+    <div class="card" v-for="x in extras" :key="x.title">
+      <h3>📌 {{ x.title }}</h3>
+      <div style="font-size:15px;line-height:1.5;margin-bottom:8px">{{ x.blurb }}</div>
+      <div class="wiki-text" v-if="x.w.extract">{{ short(x.w.extract) }}</div>
+      <div class="img-credit" style="margin:6px 0 0" v-if="x.w.img">Bild: <a class="external" :href="x.w.img.page" target="_blank" rel="noopener">{{ x.w.img.author }}</a>, {{ x.w.img.license }}</div>
+      <img v-if="x.w.img" class="inline-img" :src="base + x.w.img.src" :alt="x.title" loading="lazy" />
+      <div class="wiki-src">Quelle: <a class="external" :href="x.w.url" target="_blank" rel="noopener">Wikipedia – {{ x.w.title }}</a> (CC BY-SA 4.0)</div>
+    </div>
+
+    <div class="card">
+      <h3>🔎 Empfehlungen (Recherche)</h3>
+      <div class="rec" v-for="r in city.recs" :key="r.title">
+        <div class="rec-t">{{ r.title }}</div>
+        <div class="rec-x">{{ r.text }}</div>
+        <div class="rec-s" v-if="r.src.url">Quelle: <a class="external" :href="r.src.url" target="_blank" rel="noopener">{{ r.src.name }}</a></div>
+        <div class="rec-s" v-else>Quelle: {{ r.src.name }}</div>
+      </div>
+      <div class="small-note">Zusammengefasst aus Reiseportalen und Reiseführern (Stand Dezember 2026). Öffnungszeiten und Preise vor Ort prüfen.</div>
+    </div>
+
+    <div class="card own">
+      <h3>⭐ Eigene Empfehlungen</h3>
+      <div class="rec" v-for="r in city.own" :key="r.title">
+        <div class="rec-t">{{ r.title }}</div>
+        <div class="rec-x">{{ r.text }}</div>
+      </div>
+      <div class="small-note" v-if="!city.own.length">Noch leer. Hier kommen später Ihre eigenen Empfehlungen und Notizen hin.</div>
+    </div>
+
+    <div class="card">
+      <h3>📖 Grundinformationen</h3>
+      <div class="wiki-text">{{ w.extract }}</div>
+      <div class="wiki-src">Quelle: <a class="external" :href="w.url" target="_blank" rel="noopener">Wikipedia – {{ w.title }}</a>, Text unter <a class="external" href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener">CC BY-SA 4.0</a>, Autor:innen siehe Artikelversionsgeschichte. Gekürzt.</div>
+    </div>
+    <div class="pad-bottom"></div>
+  </f7-page>
+</template>
+
+<script setup>
+import { computed } from 'vue';
+import { cityById } from '../data/cities.js';
+import { days, stations } from '../data/trip.js';
+import { legs } from '../data/schedule.js';
+import wiki from '../data/wiki.json';
+import { gradient, parts, pinUrl } from '../utils.js';
+import MapView from '../components/MapView.vue';
+
+const props = defineProps({ f7route: Object });
+const base = import.meta.env.BASE_URL;
+const city = cityById[props.f7route.params.id] || cityById.hiroshima;
+const w = wiki[city.wiki];
+const cityDays = days.filter(d => city.days.includes(d.id));
+const extras = (city.extras || []).map(e => ({ ...e, w: wiki[e.wiki] }));
+// Kartenbild: der Tag, an dem der Aufenthalt am meisten "vor Ort" ist
+const MAPDAY = { hiroshima: 3, miyajima: 3, okayama: 4, koya: 6, kyoto: 8, tokyo: 10 };
+const PIN = { hiroshima: 'hiroshima', miyajima: 'miyajima', okayama: 'okayama', koya: 'koya', kyoto: 'kyoto', tokyo: 'tokyo' };
+const mapKey = MAPDAY[city.id];
+const pin = PIN[city.id];
+const short = t => (t.length > 700 ? t.slice(0, t.lastIndexOf('. ', 700) + 1) : t);
+</script>

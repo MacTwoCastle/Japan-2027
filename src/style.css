@@ -137,3 +137,68 @@ body { -webkit-tap-highlight-color: transparent; }
 
 .dark, .theme-dark { --card-bg: #1c1c1e; }
 .dark .card, .dark .info-card, .dark .day-card { box-shadow: 0 0 0 1px rgba(255,255,255,.06); }
+
+/* --- Zeiten, Strecken, Karten --- */
+.budget { display: flex; gap: 10px; margin-bottom: 10px; }
+.budget > div { flex: 1; background: rgba(128,128,128,.12); border-radius: 14px; padding: 8px 12px; }
+.budget span { display: block; font-size: 11px; opacity: .65; text-transform: uppercase; letter-spacing: .5px; font-weight: 700; }
+.budget b { font-size: 14px; }
+.slot { display: flex; gap: 10px; padding: 7px 0; border-top: 1px solid rgba(128,128,128,.15); font-size: 14px; }
+.slot .st { flex: 0 0 96px; font-weight: 700; opacity: .75; }
+.slot.tour .sx { font-weight: 600; }
+.slot.free .st, .slot.free .sx { color: #3d7a35; }
+.dark .slot.free .st, .dark .slot.free .sx { color: #a5d6a0; }
+.small-note { font-size: 12px; opacity: .6; margin-top: 8px; line-height: 1.4; }
+.legs { display: flex; flex-direction: column; gap: 10px; margin: 6px 0; }
+.leg { display: flex; gap: 10px; }
+.leg-ic { flex: 0 0 34px; height: 34px; border-radius: 50%; background: rgba(128,128,128,.14); display: flex; align-items: center; justify-content: center; font-size: 17px; }
+.leg-main { flex: 1; min-width: 0; }
+.leg-route { font-weight: 700; font-size: 15px; }
+.leg-time { font-size: 13px; opacity: .85; }
+.leg-note { font-size: 13px; opacity: .65; }
+.leg-src { font-size: 11px; color: #3d7a35; font-weight: 700; margin-top: 2px; }
+.dark .leg-src { color: #a5d6a0; }
+.leg-links { margin-top: 4px; display: flex; gap: 14px; font-size: 13px; }
+.mapbox { margin: 10px 0 4px; }
+.mapwrap { position: relative; width: 100%; border-radius: 14px; overflow: hidden; background: #e8e4dc; }
+.mapwrap img, .mapwrap svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.map-credit { font-size: 10px; opacity: .55; text-align: right; margin-top: 3px; }
+.maplinks { display: flex; gap: 10px; flex-wrap: wrap; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 4px 20px 6px; font-size: 12px; opacity: .8; }
+.route-day h3 { align-items: center; }
+.rd-badge { flex: 0 0 30px; height: 30px; border-radius: 50%; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 14px; }
+.rd-title { font-size: 15px; min-width: 0; }
+.tchips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.tc { font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px; background: rgba(31,58,95,.12); color: var(--ai); }
+.tc.sight { background: rgba(212,162,76,.2); color: #8a6414; }
+.dark .tc { color: #9fc3ee; background: rgba(159,195,238,.15); }
+.dark .tc.sight { color: #f0cf8b; background: rgba(240,207,139,.14); }
+.route-pill { text-decoration: none; }
+
+/* Städte */
+.city-card, .city-hero { position: relative; display: block; overflow: hidden; color: #fff; text-decoration: none; }
+.city-card { margin: 0 16px 14px; height: 150px; border-radius: 20px; box-shadow: 0 6px 18px rgba(0,0,0,.18); }
+.city-hero { margin: 0; height: 230px; border-radius: 0 0 28px 28px; }
+.cc-img { position: absolute; inset: 0; background-size: cover; background-position: center; }
+.cc-shade { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,.65), rgba(0,0,0,.05) 70%); }
+.cc-body { position: absolute; left: 16px; right: 16px; bottom: 14px; }
+.cc-k { font-size: 15px; opacity: .9; font-family: "Hiragino Mincho ProN","Yu Mincho",serif; font-weight: 700; }
+.cc-n, .city-hero h1 { margin: 0; font-size: 28px; font-weight: 800; }
+.cc-t { font-size: 14px; opacity: .95; }
+.cc-m { font-size: 12px; opacity: .8; margin-top: 2px; }
+.img-credit { font-size: 10px; opacity: .6; margin: 6px 20px 0; }
+.inline-img { width: 100%; border-radius: 14px; margin-top: 8px; display: block; }
+.mini-day { display: flex; align-items: center; gap: 10px; padding: 9px 0; border-top: 1px solid rgba(128,128,128,.15); color: inherit; text-decoration: none; }
+.mini-day:first-of-type { border-top: 0; }
+.md-d { flex: 0 0 auto; min-width: 58px; text-align: center; color: #fff; font-size: 12px; font-weight: 800; padding: 5px 8px; border-radius: 10px; }
+.md-t { flex: 1; font-size: 15px; font-weight: 600; min-width: 0; }
+.md-t small { font-weight: 400; opacity: .6; }
+.md-c { opacity: .4; font-size: 20px; }
+.rec { padding: 8px 0; border-top: 1px solid rgba(128,128,128,.15); }
+.rec:first-of-type { border-top: 0; }
+.rec-t { font-weight: 700; font-size: 15px; }
+.rec-x { font-size: 14px; line-height: 1.45; margin-top: 2px; }
+.rec-s { font-size: 11px; opacity: .6; margin-top: 3px; }
+.wiki-text { font-size: 14px; line-height: 1.5; white-space: pre-line; }
+.wiki-src { font-size: 11px; opacity: .6; margin-top: 8px; line-height: 1.4; }
+.card.own { border: 2px dashed rgba(212,162,76,.6); }

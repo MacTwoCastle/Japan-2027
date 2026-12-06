@@ -42,3 +42,18 @@ export async function copyText(text) {
     return ok;
   }
 }
+
+import { places } from './data/schedule.js';
+export function dirUrl(fromId, toId, mode = 'transit') {
+  const a = places[fromId], b = places[toId];
+  const dirflg = mode === 'walk' ? 'w' : 'r';
+  return `https://maps.apple.com/?saddr=${a.lat},${a.lon}&daddr=${b.lat},${b.lon}&dirflg=${dirflg}`;
+}
+export function googleDirUrl(fromId, toId, mode = 'transit') {
+  const a = places[fromId], b = places[toId];
+  return `https://www.google.com/maps/dir/?api=1&origin=${a.lat},${a.lon}&destination=${b.lat},${b.lon}&travelmode=${mode === 'walk' ? 'walking' : 'transit'}`;
+}
+export function pinUrl(id) {
+  const p = places[id];
+  return `https://maps.apple.com/?ll=${p.lat},${p.lon}&q=${encodeURIComponent(p.name)}`;
+}

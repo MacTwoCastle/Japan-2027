@@ -15,10 +15,10 @@
     </div>
 
     <div class="route-strip">
-      <div v-for="s in routeStops" :key="s" class="route-pill" :style="{ background: gradient(s) }">
-        <div class="k">{{ stations[s].kanji }}</div>
-        <div class="n">{{ stations[s].name }}</div>
-      </div>
+      <a v-for="c in cities" :key="c.id" class="route-pill" :href="`/city/${c.id}/`" :style="{ background: gradient(c.station) }">
+        <div class="k">{{ stations[c.station].kanji }}</div>
+        <div class="n">{{ stations[c.station].name }}</div>
+      </a>
     </div>
 
     <div class="section-title">Reiseverlauf</div>
@@ -33,9 +33,22 @@
         <div class="daynr">Tag {{ d.id }}<span v-if="isToday(d)" class="today-badge">HEUTE</span></div>
         <div class="t">{{ d.title }}</div>
         <div class="p">{{ stations[d.station].emoji }} {{ d.place }}</div>
+        <div class="tchips">
+          <span class="tc">{{ modeIcons(d.id) }} {{ budget[d.id].travel }}</span>
+          <span class="tc sight" v-if="budget[d.id].sight !== '–'">📍 {{ budget[d.id].sight }}</span>
+        </div>
         <div class="meals" v-if="d.meals.length">
           <span class="meal" v-for="m in d.meals" :key="m">{{ MEAL[m] }}</span>
         </div>
+      </div>
+    </a>
+
+    <div class="section-title">Mehr</div>
+    <a class="day-card" href="/program/">
+      <div class="side" style="background: linear-gradient(160deg,#1f3a5f,#bc002d)"><div class="d">📘</div></div>
+      <div class="body">
+        <div class="t">Reiseprogramm Marco Polo</div>
+        <div class="p">Tagesübersicht, Leistungen, Hinweise des Veranstalters (ST 5445-12)</div>
       </div>
     </a>
     <div class="pad-bottom"></div>
@@ -44,9 +57,11 @@
 
 <script setup>
 import { trip, days, stations } from '../data/trip.js';
+import { cities } from '../data/cities.js';
+import { legs, budget, MODES } from '../data/schedule.js';
 import { parts, gradient, daysUntil, MEAL } from '../utils.js';
 
-const routeStops = ['hiroshima', 'miyajima', 'okayama', 'koya', 'kyoto', 'tokyo'];
 const left = daysUntil(trip.start);
 const isToday = d => daysUntil(d.date) === 0;
+const modeIcons = id => [...new Set(legs[id].map(l => MODES[l.mode].icon))].join('');
 </script>

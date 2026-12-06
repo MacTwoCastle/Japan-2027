@@ -1,0 +1,97 @@
+{
+ "hiroshima": {
+  "title": "Hiroshima",
+  "url": "https://de.wikipedia.org/wiki/Hiroshima",
+  "extract": "Hiroshima (​/⁠çiɺoɕima⁠/​,, dt. „weiträumige Insel“; im Deutschen auch Hiroschima; jap. 広島市 Hiroshima-shi, deutsch ‚[kreisfreie] Stadt Hiroshima‘, englisch Hiroshima City/City of Hiroshima) ist eine Hafenstadt im Südwesten der japanischen Hauptinsel Honshū mit einigen vorgelagerten Inseln und der Verwaltungssitz der gleichnamigen Präfektur Hiroshima (Hiroshima-ken).\nWeltweite Bekanntheit erlangte Hiroshima als Ziel des ersten kriegerischen Kernwaffeneinsatzes am 6. August 1945.",
+  "img": {
+   "src": "img/hiroshima.jpg",
+   "file": "Atomic_Bomb_Dome_Jul_2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Atomic_Bomb_Dome_Jul_2015.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Dmitrij Rodionov (DR)"
+  }
+ },
+ "miyajima": {
+  "title": "Itsukushima-Schrein",
+  "url": "https://de.wikipedia.org/wiki/Itsukushima-Schrein",
+  "extract": "Der Itsukushima-Schrein (japanisch 厳島神社 Itsukushima-jinja) ist ein Shintō-Schrein auf der Insel Miyajima in Hatsukaichi in der Präfektur Hiroshima in Japan.\nDie japanische Regierung hat die Anlage 1952 zur Besonderen historischen Stätte (tokubetsu shiseki) erklärt, sowie mehrere Gebäude und Gegenstände zu Nationalschätzen. Seit 1996 gehört er zum UNESCO-Weltkulturerbe.",
+  "img": {
+   "src": "img/miyajima.jpg",
+   "file": "Itsukushima_torii_distance.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Itsukushima_torii_distance.jpg",
+   "license": "CC BY-SA 2.5",
+   "author": "Rdsmith4"
+  }
+ },
+ "okayama": {
+  "title": "Okayama",
+  "url": "https://de.wikipedia.org/wiki/Okayama",
+  "extract": "Okayama (japanisch 岡山市 Okayama-shi, deutsch ‚(kreisfreie) Stadt Okayama‘, englisch Okayama City/City of Okayama) ist Sitz der Verwaltung der Präfektur Okayama auf Honshū, der Hauptinsel von Japan. Die Hafenstadt liegt an der Mündung des Asahi-Flusses in die Seto-Inlandsee.",
+  "img": {
+   "src": "img/okayama.jpg",
+   "file": "250505_Korakuen_Okayama_Japan06s3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:250505_Korakuen_Okayama_Japan06s3.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "663highland"
+  }
+ },
+ "naoshima": {
+  "title": "Naoshima (Insel)",
+  "url": "https://de.wikipedia.org/wiki/Naoshima_(Insel)",
+  "extract": "Naoshima (japanisch 直島) ist eine Insel in der japanischen Seto-Inlandsee in der Präfektur Kagawa.",
+  "img": null
+ },
+ "himeji": {
+  "title": "Burg Himeji",
+  "url": "https://de.wikipedia.org/wiki/Burg_Himeji",
+  "extract": "Die Burg Himeji (japanisch 姫路城, Himeji-jō) befindet sich in der Stadt Himeji in der japanischen Präfektur Hyōgo.\nSie ist eines der ältesten erhaltenen Bauwerke aus dem Japan des 17. Jahrhunderts. Die Burganlage, die aus 83 einzelnen Gebäuden besteht, gilt als schönstes Beispiel des japanischen Burgenbaus und hat den Beinamen Shirasagijō (白鷺城, dt. „Weißer-Reiher-Burg“), eine Anspielung auf ihre weißen Außenmauern und Dächer. Trotz ihrer architektonischen Schönheit, wie z. B.",
+  "img": {
+   "src": "img/himeji.jpg",
+   "file": "Himeji_castle_in_may_2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Himeji_castle_in_may_2015.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Nikos Kitsakis"
+  }
+ },
+ "koya": {
+  "title": "Kōya-san",
+  "url": "https://de.wikipedia.org/wiki/K%C5%8Dya-san",
+  "extract": "Als Kōya-san (japanisch 高野山; kōya 高野 = Hochebene, san 山 = Berg) bezeichnet man im heutigen allgemeinen Sprachgebrauch eine Gruppe von Bergen in Japans Präfektur Wakayama südlich von Ōsaka samt der von ihnen eingeschlossenen Hochebene (Seehöhe ca. 800 m).\nEigentlich handelt es sich nicht um eine geographische Bezeichnung. Kōya-san ist der Beiname des dortigen buddhistischen Kongōbu-Tempels (Kongōbu-ji, 金剛峯寺). Dieser umfasst die gesamte Hochebene mit zahlreichen Untertempeln. Wer zum Kōya-san geht, sucht daher diesen Tempel auf. Alle anderen Tempel gelten als untergeordnete Tempel (tatchū-jiin, 塔頭寺院), weshalb sie in ihrem Namen die Bezeichnung -in, (院) führen.",
+  "img": {
+   "src": "img/koya.jpg",
+   "file": "Kongobuji-Koyasan-Portal.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Kongobuji-Koyasan-Portal.JPG",
+   "license": "CC0",
+   "author": "WolfgangMichel"
+  }
+ },
+ "kyoto": {
+  "title": "Kyōto",
+  "url": "https://de.wikipedia.org/wiki/Ky%C5%8Dto",
+  "extract": "Kyōto (japanisch 京都市 Kyōto-shi), im Deutschen auch Kioto (oder Kyoto) geschrieben, ist eine der geschichtlich und kulturell bedeutendsten Städte Japans. Sie liegt im Südwesten der japanischen Hauptinsel Honshū im Ballungsgebiet Kansai. Beide Schriftzeichen des heutigen Stadtnamens werden alleine jeweils „Miyako“ gelesen und bedeuten im Japanischen wörtlich „kaiserliche Residenz“. In der heutigen sinojapanischen Lesung entspricht die Silbe „Kyō-“ einer Go-on-Lesung und die Silbe „-to“ einer Kan-on-Lesung.\nKyōto war von 794 bis 1868 Sitz des kaiserlichen Hofes von Japan und ist heute der Verwaltungssitz der Präfektur Kyōto.\n14 Tempel und Shintō-Schreine wurden zusammen mit drei anderen in den benachbarten Städten Uji und Ōtsu 1994 zum UNESCO-Welterbe Historisches Kyōto (Kyōto, Uji und Ōtsu) erklärt.",
+  "img": {
+   "src": "img/kyoto.jpg",
+   "file": "京都夜景_2015_(31985638715).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E4%BA%AC%E9%83%BD%E5%A4%9C%E6%99%AF_2015_(31985638715).jpg",
+   "license": "CC BY 2.0",
+   "author": "Harald Johnsen"
+  }
+ },
+ "kamakura": {
+  "title": "Kamakura",
+  "url": "https://de.wikipedia.org/wiki/Kamakura",
+  "extract": "Kamakura (wörtlich Sichellager jap. 鎌倉市 Kamakura-shi, deutsch ‚(kreisfreie) Stadt Kamakura‘, englisch Kamakura City) ist eine Stadt in der japanischen Präfektur Kanagawa. Während der sogenannten Kamakura-Zeit war die Stadt von 1185 bis 1333 de facto die Hauptstadt Japans."
+ },
+ "tokyo": {
+  "title": "Tokio",
+  "url": "https://de.wikipedia.org/wiki/Tokio",
+  "extract": "Tokio (auch Tokyo, japanisch  Tōkyō [to̞ːkjo̞ː], deutsch ‚östliche Hauptstadt‘) ist die Hauptstadt von Japan. Es ist eine Weltstadt in der Kantō-Region im Osten der japanischen Hauptinsel Honshū. Mit 9.640.742 Einwohnern (Stand: 2021) ist die bevölkerungsreichste Metropole des Landes Sitz der japanischen Regierung und des Tennō als Teil des Hauptstadtgebietes Japans. Sie umfasst die 23 Bezirke auf dem Gebiet der 1943 als Verwaltungseinheit abgeschafften Stadt Tokio und ist damit keine eigene Gebietskörperschaft mehr; stattdessen bilden die Bezirke zusammen mit den Städten und Gemeinden der westlich gelegenen Tama-Region und den südlichen Izu- und Ogasawara-Inseln die Präfektur Tokio.",
+  "img": {
+   "src": "img/tokyo.jpg",
+   "file": "Tokyo_Montage_2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Montage_2015.jpg",
+   "license": "CC BY-SA 3.0",
+   "author": "Hogweard"
+  }
+ }
+}
