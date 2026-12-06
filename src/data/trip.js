@@ -326,7 +326,7 @@ export const checklists = [
   {
     id: 'vorher', title: 'Vor der Reise', emoji: '📋', color: '#2b5876',
     items: [
-      'Reisepass prüfen (gültig, Name = Ticket)',
+      { t: 'Reisepässe prüfen (gültig, Name = Ticket)', done: true },
       'Allergien/Kostwünsche melden (bis ca. 14.04.2027)',
       'Reise-Krankenversicherung prüfen',
       'Kreditkarte/Girokarte für Ausland freischalten',
