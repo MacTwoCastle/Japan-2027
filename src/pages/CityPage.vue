@@ -76,6 +76,23 @@
       <div class="small-note">Zusammengefasst aus Tempel- und Tourismusseiten (Stand Dezember 2026). Jeder Tempel hat eigene Regeln.</div>
     </div>
 
+    <div class="card" v-if="city.eat">
+      <h3>🍜 Essen gehen (Tripadvisor)</h3>
+      <div class="small-note" style="margin:0 0 8px">{{ city.eat.when }} {{ city.eat.note }} Stand {{ city.eat.date }}.</div>
+      <div class="ta" v-for="(r, i) in city.eat.items" :key="r.name">
+        <div class="ta-head"><span class="ta-rank">{{ i + 1 }}</span><span class="ta-name">{{ r.name }}</span></div>
+        <div class="ta-meta">★ {{ r.rating }} ({{ r.count }}) · {{ r.kitchen }} · {{ r.price }}</div>
+        <ul class="ta-tips">
+          <li>{{ r.tip }}</li>
+          <li>Reservierung: {{ r.res }} · Zeiten: {{ r.hours }}</li>
+          <li>Vegetarisch: {{ r.veg }}</li>
+        </ul>
+        <a class="external ta-link" :href="r.url" target="_blank" rel="noopener">Tripadvisor ansehen</a>
+      </div>
+      <div class="small-note">Preisniveau: € günstig, €€–€€€ mittel, €€€€ gehoben (Tripadvisor). Rechnen Sie beim Kurs mit ca. 174 ¥ je €. Öffnungszeiten stammen meist nur vom Abruftag, „laut Lokal“ ist Eigenwerbung. Reservierung, Öffnungszeiten und Preise vorab prüfen. Kaiseki und Izakayas von Einheimischen sind auf Tripadvisor kaum vertreten.</div>
+      <div class="rec-s">Quelle: <a class="external" :href="city.eat.list" target="_blank" rel="noopener">{{ city.eat.src }}</a>, in eigenen Worten zusammengefasst.</div>
+    </div>
+
     <div class="card" v-if="city.free">
       <h3>🗓️ Vorschläge für die freie Zeit</h3>
       <div class="rec" v-for="f in city.free" :key="f.slot">

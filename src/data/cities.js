@@ -98,6 +98,21 @@ export const cities = [
   {
     id: 'kyoto', station: 'kyoto', wiki: 'kyoto', days: [7, 8, 9], nights: 'Nacht 6–7 (25.–27. Mai)',
     tagline: 'Kaiserstadt der Tempel',
+    eat: {
+      date: '06.12.2026', list: 'https://www.tripadvisor.de/Restaurants-g298564-Kyoto_Kyoto_Prefecture_Kinki.html', src: 'Tripadvisor – Restaurants Kyoto',
+      when: 'Frei: Abend an Tag 7, Mittag und Abend an Tag 8 (Mittag Tag 7 ist der Kochkurs).',
+      note: 'Zwei Lokale passen gut zum Programm: Okonomiyaki Katsu nahe Kinkaku-ji und ISSUN BOUSHI am Weg zum Kiyomizu-dera. Reihenfolge laut Tripadvisor („Präsentiert“).',
+      items: [
+      { name: 'Wagyu Restaurant Bungo Gion', rating: '5,0', count: '2.269', kitchen: 'Wagyu (Yakiniku-Stil)', price: '€€€€', res: 'online möglich', hours: 'nur Abendessen', veg: 'nicht angegeben', url: 'https://www.tripadvisor.de/Restaurant_Review-g298564-d25376252-Reviews-Wagyu_Restaurant_Bungo_Gion-Kyoto_Kyoto_Prefecture_Kinki.html', tip: 'An der Shimbashi-dori in Gion, historisches Gebäude. Das Fleisch wird zubereitet, man grillt nicht selbst. Höchstes Preisniveau der Liste.' },
+      { name: 'Kyoto Gyoza enen Gion Honten', rating: '4,9', count: '208', kitchen: 'Gyoza', price: '€€–€€€', res: 'nicht angegeben', hours: 'nicht angegeben', veg: 'laut Lokal ja', url: 'https://www.tripadvisor.de/Restaurant_Review-g298564-d33354963-Reviews-Kyoto_Gyoza_enen_Gion_Honten-Kyoto_Kyoto_Prefecture_Kinki.html', tip: 'Liegt in Gion.' },
+      { name: 'Okonomiyaki Katsu', rating: '4,9', count: '478', kitchen: 'Okonomiyaki', price: '€', res: 'nicht angegeben', hours: 'nur Mittagessen', veg: 'nicht angegeben', url: 'https://www.tripadvisor.de/Restaurant_Review-g298564-d7437189-Reviews-Okonomiyaki_Katsu-Kyoto_Kyoto_Prefecture_Kinki.html', tip: 'Nur 12 Plätze, nur Bargeld, nur mittags. Liegt bei Ryōan-ji, nahe Kinkaku-ji (Tag 8).' },
+      { name: 'Japanese Noodle ISSUN BOUSHI', rating: '4,9', count: '791', kitchen: 'Udon/Nudeln mit Dashi', price: '€€–€€€', res: 'nicht angegeben', hours: 'laut Lokal ab 8 Uhr', veg: 'nicht angegeben', url: 'https://www.tripadvisor.de/Restaurant_Review-g298564-d25080227-Reviews-Japanese_Noodle_ISSUN_BOUSHI-Kyoto_Kyoto_Prefecture_Kinki.html', tip: 'Am Weg zum Kiyomizu-dera, ab 8 Uhr offen: Option zum Frühstück vor einem frühen Tempelbesuch.' },
+      { name: 'Kikyo Sushi', rating: '4,8', count: '617', kitchen: 'Sushi, Tempura', price: '€€–€€€', res: 'nicht angegeben', hours: 'nicht angegeben', veg: 'nicht angegeben (nur glutenfrei genannt)', url: 'https://www.tripadvisor.de/Restaurant_Review-g298564-d9616696-Reviews-Kikyo_Sushi-Kyoto_Kyoto_Prefecture_Kinki.html', tip: 'Klassisches Sushi und Tempura.' },
+      { name: 'Fire Ramen Menbaka', rating: '4,5', count: '1.294', kitchen: 'Ramen', price: '€€–€€€', res: 'laut Lokal empfohlen (TableCheck)', hours: 'nicht angegeben', veg: 'laut Lokal ja, auch vegan (auf Nachfrage)', url: 'https://www.tripadvisor.de/Restaurant_Review-g298564-d6520634-Reviews-Fire_Ramen_Menbaka-Kyoto_Kyoto_Prefecture_Kinki.html', tip: 'Show mit Stichflamme über der Schüssel; in der Hauptsaison ohne Reservierung Wartezeit.' },
+      { name: 'Teppan Tavern Tenamonya', rating: '4,8', count: '761', kitchen: 'Teppanyaki, Wagyu', price: '€€–€€€', res: 'laut Lokal nur mit Reservierung', hours: 'nur Abendessen', veg: 'ja, auch vegan', url: 'https://www.tripadvisor.de/Restaurant_Review-g298564-d3884813-Reviews-TEPPAN_TAVERN_TENAMONYA-Kyoto_Kyoto_Prefecture_Kinki.html', tip: 'Kleines Lokal mit zwei Menüs (A5-Wagyu), laut Lokal besonders für Paare.' },
+      { name: 'Kyoto Tonkatsu Katsuda Shijo Karasuma', rating: '4,9', count: '198', kitchen: 'Tonkatsu', price: '€€–€€€', res: 'nicht angegeben', hours: 'nicht angegeben', veg: 'nicht angegeben', url: 'https://www.tripadvisor.de/Restaurant_Review-g298564-d26209474-Reviews-Kyoto_Tonkatsu_Katsuda_Sijo_Karasuma-Kyoto_Kyoto_Prefecture_Kinki.html', tip: 'Paniertes Schweinekotelett.' }
+      ]
+    },
     docs: [
       'Kochkurs bei Frau Kaori im Gästehaus (inkl. Mittagessen)',
       'Optional: Geisha-Viertel Gion am Abend',
@@ -122,6 +137,21 @@ export const cities = [
   {
     id: 'tokyo', station: 'tokyo', wiki: 'tokyo', days: [9, 10, 11, 12], taExtra: ['kamakura'], nights: 'Nacht 8–10 (27.–30. Mai)',
     tagline: 'Metropole zwischen Tradition und Neon',
+    eat: {
+      date: '06.12.2026', list: 'https://www.tripadvisor.de/Restaurants-g298184-Tokyo_Tokyo_Prefecture_Kanto.html', src: 'Tripadvisor – Restaurants Tokio',
+      when: 'Frei: Mittag und Abend an Tag 9, 10 und 11 (nur Frühstück inklusive).',
+      note: 'In Tokio dominieren günstige Ramen- und Gyoza-Läden. Reihenfolge laut Tripadvisor („Präsentiert“, nicht nur nach Bewertung).',
+      items: [
+      { name: 'Ichiran Shibuya', rating: '4,5', count: '2.281', kitchen: 'Ramen', price: '€', res: 'keine, Warteschlange', hours: 'rund um die Uhr', veg: 'nicht angegeben', url: 'https://www.tripadvisor.de/Restaurant_Review-g1066456-d1688898-Reviews-Ichiran_Shibuya-Shibuya_Tokyo_Tokyo_Prefecture_Kanto.html', tip: 'Nur Bargeld, Bestellung am Automaten, Einzelkabinen. Wartezeit zu Stoßzeiten 30 Min. bis über 2 Std., außerhalb der Essenszeiten kürzer.' },
+      { name: 'Gyopao Gyoza Shinjuku', rating: '4,9', count: '2.581', kitchen: 'Gyoza', price: '€€–€€€', res: 'online möglich', hours: 'heute 12:00–23:45', veg: 'nicht angegeben', url: 'https://www.tripadvisor.de/Restaurant_Review-g14133707-d21073194-Reviews-Gyopao_Gyoza_Shinjuku-Shinjuku_3_Chome_Shinjuku_Tokyo_Tokyo_Prefecture_Kanto.html', tip: 'Englischsprachiges Personal und englische Karte; laut einer Bewertung sind Allergene angegeben.' },
+      { name: 'Tsujita Ginza', rating: '4,9', count: '108', kitchen: 'Ramen/Tsukemen', price: '€', res: 'nicht angegeben', hours: 'nicht angegeben', veg: 'nicht angegeben', url: 'https://www.tripadvisor.de/Restaurant_Review-g14129573-d26856625-Reviews-Tsujita_Ginza-Ginza_Chuo_Tokyo_Tokyo_Prefecture_Kanto.html', tip: 'Tsukemen: Nudeln zum Eintauchen in die Brühe.' },
+      { name: 'Seafood Buffet Dining Ginza Happo', rating: '4,3', count: '394', kitchen: 'Buffet, Meeresfrüchte', price: '€€–€€€', res: 'online möglich', hours: 'heute 11:30–22:00', veg: 'nicht angegeben', url: 'https://www.tripadvisor.de/Restaurant_Review-g14129573-d27444043-Reviews-Seafood_Buffet_Dining_Ginza_Happo-Ginza_Chuo_Tokyo_Tokyo_Prefecture_Kanto.html', tip: 'All-you-can-eat mit Fleisch und Meeresfrüchten, auf der Liste als „Aktionsangebot“ markiert.' },
+      { name: 'Uobei Shibuya Dogenzaka', rating: '4,4', count: '1.096', kitchen: 'Sushi vom Band (digital)', price: '€', res: 'nicht angegeben', hours: 'heute 10:30–23:00', veg: 'ja (auch glutenfrei)', url: 'https://www.tripadvisor.de/Restaurant_Review-g1066456-d3871559-Reviews-Uobei_Shibuya_Dogenzaka-Shibuya_Tokyo_Tokyo_Prefecture_Kanto.html', tip: 'Liegt nahe Shibuya Crossing, Bestellung digital.' },
+      { name: 'Gyopao Gyoza Roppongi', rating: '4,9', count: '4.224', kitchen: 'Gyoza, Izakaya', price: '€€–€€€', res: 'online, laut Lokal oft ausgebucht', hours: 'laut Lokal täglich 11:00–07:00', veg: 'nicht angegeben', url: 'https://www.tripadvisor.de/Restaurant_Review-g14129735-d1666071-Reviews-GYOPAO_Gyoza_Roppongi-Roppongi_Minato_Tokyo_Tokyo_Prefecture_Kanto.html', tip: 'Reservierung empfohlen. Roppongi ist laut Auswärtigem Amt ein Viertel mit erhöhtem Betrugsrisiko.' },
+      { name: 'Asakusa Udon', rating: '4,9', count: '172', kitchen: 'Udon', price: '€€–€€€', res: 'nicht angegeben', hours: 'laut Lokal ab 7 Uhr', veg: 'ja, auch vegan', url: 'https://www.tripadvisor.de/Restaurant_Review-g14134311-d34021551-Reviews-Asakusa_Udon-Asakusa_Taito_Tokyo_Tokyo_Prefecture_Kanto.html', tip: '4 Gehminuten vom Senso-ji, passt zu Tag 11.' },
+      { name: 'MO-MO-PARADISE Shinjuku Higashiguchi', rating: '4,9', count: '508', kitchen: 'Shabu-Shabu/Sukiyaki', price: '€€–€€€', res: 'online möglich', hours: 'nicht angegeben', veg: 'nicht angegeben', url: 'https://www.tripadvisor.de/Restaurant_Review-g14133707-d19093674-Reviews-MO_MO_PARADISE_Shinjuku_Higashiguchi-Shinjuku_3_Chome_Shinjuku_Tokyo_Tokyo_Pre.html', tip: 'Personal erklärt die Zubereitung am Tisch; vor allem Fleisch.' }
+      ]
+    },
 
     free: [
       { slot: 'Freier Nachmittag (Fr 28. Mai)', what: 'Shinjuku Gyoen, danach die kostenlose Aussichtsplattform im Rathaus (Tochō)', how: 'Gyoen: U-Bahn Shinjuku-gyoemmae oder ca. 10 Min. zu Fuß ab Shinjuku. Tochō: Station Tochōmae oder 10–15 Min. ab Shinjuku-West', time: 'ca. 4 Std. insgesamt' },

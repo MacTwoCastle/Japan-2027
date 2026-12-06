@@ -252,6 +252,8 @@ export const infoSections = [
   {
     id: 'geld', emoji: '💴', color: '#c62828', title: 'Geld & Preise',
     items: [
+      'Kurs (EZB-Referenzkurs 04.12.2026): 1 € ≈ 174 ¥, also 100 ¥ ≈ 0,57 €. Faustregel: 1.000 ¥ ≈ 5,75 €; 5.000 ¥ ≈ 28,70 €; 10.000 ¥ ≈ 57,50 €.',
+      'Der Kurs schwankt: 2026 lag er laut Datenportalen zwischen ca. 173 und 188 ¥ je €, also rund 8 %. Der Euro ist gegenüber dem Yen zuletzt gefallen, Ausgaben in Japan werden dadurch eher teurer. Zur Reiseplanung 5–10 % Puffer einrechnen; den aktuellen Kurs kurz vor Abreise prüfen.',
       'Währung: Yen (JPY). Beim Abheben am Automaten NICHT in Euro umrechnen lassen (schlechter Kurs).',
       'Karte vor der Reise für Länder außerhalb Europas freischalten lassen.',
       'Richtwerte: Hauptmahlzeit 8–20 €, Nudelsuppe 3–8 €, Kaffee ca. 3 €, alkoholfreie Getränke 2–4 €.',
