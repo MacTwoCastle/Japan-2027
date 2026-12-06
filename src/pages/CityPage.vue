@@ -57,6 +57,25 @@
       <div class="small-note">Zusammengefasst aus Reiseportalen und Reiseführern (Stand Dezember 2026). Öffnungszeiten und Preise vor Ort prüfen.</div>
     </div>
 
+    <div class="card" v-if="t">
+      <h3>🏆 Tripadvisor Top 10</h3>
+      <div class="small-note" style="margin:0 0 8px">Stand {{ t.date }} · ✔ = bereits im Marco-Polo-Programm. {{ t.note }} Preise stammen oft nur aus einzelnen Bewertungen, bitte prüfen.</div>
+      <div class="ta" v-for="it in t.items" :key="it.rank" :class="{ prog: it.prog }">
+        <div class="ta-head">
+          <span class="ta-rank">{{ it.rank }}</span>
+          <span class="ta-name">{{ it.name }}</span>
+          <span class="ta-ok" v-if="it.prog">✔</span>
+        </div>
+        <div class="ta-meta">★ {{ it.rating }} ({{ it.count }})
+          <span v-if="it.dur"> · ⏱ {{ it.dur }}</span><span v-if="it.fee"> · 🎫 {{ it.fee }}</span><span v-if="it.hours"> · 🕒 {{ it.hours }}</span></div>
+        <ul class="ta-tips"><li v-for="x in it.tips" :key="x">{{ x }}</li></ul>
+        <a class="external ta-link" :href="taUrl(it)" target="_blank" rel="noopener">Tripadvisor ansehen</a>
+      </div>
+      <div class="rec-t" style="margin-top:12px">Häufige Kritikpunkte</div>
+      <ul class="ta-tips"><li v-for="x in t.critic" :key="x">{{ x }}</li></ul>
+      <div class="rec-s">Quelle: <a class="external" :href="t.list" target="_blank" rel="noopener">Tripadvisor – Top-Sehenswürdigkeiten</a>, in eigenen Worten zusammengefasst.</div>
+    </div>
+
     <div class="card own">
       <h3>⭐ Eigene Empfehlungen</h3>
       <div class="rec" v-for="r in city.own" :key="r.title">
@@ -78,6 +97,7 @@
 <script setup>
 import { computed } from 'vue';
 import { cityById } from '../data/cities.js';
+import { ta, taUrl } from '../data/tripadvisor.js';
 import { days, stations } from '../data/trip.js';
 import { legs } from '../data/schedule.js';
 import wiki from '../data/wiki.json';
@@ -88,6 +108,7 @@ const props = defineProps({ f7route: Object });
 const base = import.meta.env.BASE_URL;
 const city = cityById[props.f7route.params.id] || cityById.hiroshima;
 const w = wiki[city.wiki];
+const t = ta[city.id] || null;
 const cityDays = days.filter(d => city.days.includes(d.id));
 const extras = (city.extras || []).map(e => ({ ...e, w: wiki[e.wiki] }));
 // Kartenbild: der Tag, an dem der Aufenthalt am meisten "vor Ort" ist

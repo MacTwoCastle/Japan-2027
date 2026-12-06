@@ -206,3 +206,20 @@ body { -webkit-tap-highlight-color: transparent; }
 
 .note-line.done span:last-child { text-decoration: line-through; opacity: .5; }
 .note-line .box.checked { background: #3d7a35; border-color: #3d7a35; color: #fff; font-size: 13px; line-height: 14px; text-align: center; font-weight: 800; }
+
+/* Tripadvisor */
+.ta { padding: 10px 0; border-top: 1px solid rgba(128,128,128,.15); }
+.ta:first-of-type { border-top: 0; }
+.ta-head { display: flex; align-items: center; gap: 8px; }
+.ta-rank { flex: 0 0 24px; width: 24px; height: 24px; border-radius: 50%; background: #34e0a1; color: #1b1b1f; font-size: 12px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+.ta-name { flex: 1; font-weight: 700; font-size: 15px; min-width: 0; }
+.ta-ok { color: #3d7a35; font-weight: 800; }
+.dark .ta-ok { color: #a5d6a0; }
+.ta-meta { font-size: 12px; opacity: .7; margin: 3px 0 4px 32px; line-height: 1.4; }
+.ta-tips { margin: 0 0 0 32px; padding: 0; list-style: none; }
+.ta-tips li { position: relative; padding: 2px 0 2px 14px; font-size: 13.5px; line-height: 1.4; }
+.ta-tips li::before { content: '–'; position: absolute; left: 2px; opacity: .6; }
+.ta-link { display: inline-block; margin: 4px 0 0 32px; font-size: 12px; }
+.ta.prog .ta-rank { background: #8fd9b6; }
+.card .ta-tips li { padding: 2px 0 2px 14px; border-top: 0; }
+.card .ta-tips li::before { content: '–'; width: auto; height: auto; background: none; border-radius: 0; transform: none; top: 2px; left: 2px; opacity: .6; }

@@ -68,7 +68,11 @@ export const days = [
     tips: [
       'Bequeme Schuhe – viel Fußweg und Treppen',
       'Rehe nicht füttern, Papier und Tickets sichern (sie fressen alles)',
-      'Das Friedensmuseum ist emotional – Zeit und Ruhe einplanen'
+      'Das Friedensmuseum ist emotional – Zeit und Ruhe einplanen; oft voll (Schulklassen), Taschentücher mitnehmen',
+      'Miyajima: Gezeiten beachten – bei Ebbe läuft man zum Torii, bei Flut „schwebt“ es. Bei der Reiseleitung nach den Zeiten fragen',
+      'Seilbahn auf den Mt. Misen: letzte Talfahrt früh, nur machen, wenn genug Zeit bleibt (Gipfel ab Bergstation noch 30–60 Min. Fußweg)',
+      'Besuchersteuer auf Miyajima (ca. ¥100) möglich – Kleingeld bereithalten (ungeprüft)',
+      'Burg Hiroshima war laut einer Bewertung 2026 geschlossen – nur einplanen, wenn wieder offen'
     ],
     overnight: 'Hiroshima (Nacht 2 von 2)', map: 'Itsukushima Shrine'
   },
