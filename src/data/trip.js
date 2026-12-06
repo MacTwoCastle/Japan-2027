@@ -272,6 +272,26 @@ export const infoSections = [
     ]
   },
   {
+    id: 'einreise', emoji: '🛂', color: '#7a1f3d', title: 'Einreise, Zoll & Sicherheit',
+    items: [
+      'Quelle: Auswärtiges Amt, Reise- und Sicherheitshinweise Japan (Stand 06.12.2026). Bestimmungen können sich kurzfristig ändern, rechtsverbindlich sind nur die japanischen Stellen.',
+      'Einreise: Deutsche brauchen für Kurzaufenthalte bis 90 Tage kein Visum, ein Reisepass genügt.',
+      'Visit Japan Web ist nicht mehr nötig, kann aber die Einreise beschleunigen.',
+      'Keinen als verloren oder gestohlen gemeldeten und wiedergefundenen Pass benutzen: Das kann zu stundenlangen Verfahren oder Einreiseverweigerung führen.',
+      'Bei der Einreise werden Gesichtsfoto und Fingerabdrücke erfasst.',
+      'Passzwang: Den Reisepass in Japan immer mitführen (Kopie reicht nicht). Ohne Ausweis drohen Festhalten und Geldstrafe.',
+      'Zoll: Bargeld und Wertpapiere über 1 Mio. JPY bei Ein- und Ausfuhr melden. Verboten sind Waffen, Drogen und Aufputschmittel, Falschgeld, Pornografie und Plagiate.',
+      'Keine Wurst- und Fleischwaren mitbringen, sie werden streng kontrolliert. Freigrenzen für Alkohol und Tabak vorab beim japanischen Zoll erfragen.',
+      'Medikamente (Quelle: japanisches Gesundheitsministerium über die Botschaft, nicht AA): Verschreibungspflichtiges nur für etwa einen Monat Eigenbedarf, in Originalverpackung, mit kurzem englischem Arztschreiben. Mittel mit Amphetaminen sind verboten. Größere Mengen, Insulin oder Injektoren vorab genehmigen lassen (mind. 14 Tage vor Einreise).',
+      'Rückreise: Keine Souvenirs aus Tieren oder Pflanzen kaufen (Artenschutz, Beschlagnahme).',
+      'Gesundheit: Keine Pflichtimpfungen. Standardimpfungen (STIKO), besonders Masern, prüfen. Gegen Japanische Enzephalitis rät das AA zu Mückenschutz und Impfung; bei Interesse reisemedizinisch beraten lassen.',
+      'Das AA empfiehlt eine Auslandskranken- und Rückholversicherung.',
+      'Erdbeben sind häufig. Bei Warnung den Anweisungen von Hotel, Reiseleitung und Behörden folgen. Kostenlose App „Safety tips“ der Tourismusagentur.',
+      'Taschendiebstahl in Großstädten möglich. In Ausgehvierteln wie Roppongi, Kabuki-cho, Shibuya und Ikebukuro Betrug und K.-o.-Tropfen: Getränke nie unbeaufsichtigt lassen, keine Kundenfänger, Preise vorab klären.',
+      'Krisenvorsorgeliste „Elefand“ des Auswärtigen Amts und die App „Sicher Reisen“ nutzen.'
+    ]
+  },
+  {
     id: 'flughaefen', emoji: '🛫', color: '#2b5876', title: 'Flughäfen in Tokio',
     items: [
       'Tokio hat zwei große Flughäfen: Haneda (HND, ca. 15 km vom Zentrum, viele Inlandsflüge) und Narita (NRT, ca. 60 km entfernt, 60–90 Min. ins Zentrum).',
@@ -337,7 +357,10 @@ export const checklists = [
       { t: 'Reisepässe prüfen (gültig, Name = Ticket)', done: true },
       'Allergien/Kostwünsche melden (bis ca. 14.04.2027)',
       'Restzahlung überweisen (spätestens bis 05.05.2027)',
-      'Reise-Krankenversicherung prüfen',
+      'Auslandskranken- und Rückholversicherung abschließen (keine gebucht, vom AA empfohlen)',
+      'In Krisenvorsorgeliste „Elefand“ des Auswärtigen Amts eintragen',
+      'Optional: Visit Japan Web ausfüllen (beschleunigt Einreise)',
+      'Medikamente prüfen: Originalverpackung, englisches Arztschreiben, nichts mit Amphetaminen',
       'Kreditkarte/Girokarte für Ausland freischalten',
       'Yen-Bargeld oder Abhebung planen',
       'eSIM oder Pocket-WiFi organisieren',
