@@ -93,5 +93,125 @@
    "license": "CC BY-SA 3.0",
    "author": "Hogweard"
   }
+ },
+ "peacemuseum": {
+  "title": "Friedensmuseum Hiroshima",
+  "url": "https://de.wikipedia.org/wiki/Friedensmuseum_Hiroshima",
+  "extract": "Das Friedensmuseum Hiroshima (japanisch 平和記念資料館, Heiwa Kinen Shiryōkan; englisch Hiroshima Peace Memorial Museum) ist ein 1955 eröffnetes Museum zum Gedenken und zur Dokumentation des Atombombenabwurfs auf Hiroshima. Es befindet sich im Friedenspark von Hiroshima.",
+  "img": {
+   "src": "img/sights/peacemuseum.jpg",
+   "file": "Hiroshima_Peace_Memorial_Museum_2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hiroshima_Peace_Memorial_Museum_2009.jpg",
+   "license": "CC BY-SA 3.0",
+   "author": "Wiiii"
+  }
+ },
+ "dome": {
+  "title": "Friedensdenkmal in Hiroshima",
+  "url": "https://de.wikipedia.org/wiki/Friedensdenkmal_in_Hiroshima",
+  "extract": "Das Friedensdenkmal in Hiroshima (jap. 広島平和記念碑, Hiroshima heiwa kinenhi), auch Atombombenkuppel (原爆ドーム gembaku dōmu, engl. Atomic Bomb Dome, oft fälschlicherweise mit Atombombendom wiedergegeben) ist eine Gedenkstätte für den ersten kriegerischen Einsatz einer Atombombe. Es befindet sich im Friedenspark von Hiroshima.",
+  "img": {
+   "src": "img/sights/dome.jpg",
+   "file": "Atomic_Bomb_Dome_Jul_2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Atomic_Bomb_Dome_Jul_2015.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Dmitrij Rodionov (DR)"
+  }
+ },
+ "peacepark": {
+  "title": "Friedenspark Hiroshima",
+  "url": "https://de.wikipedia.org/wiki/Friedenspark_Hiroshima",
+  "extract": "Der Friedenspark Hiroshima (japanisch 広島平和記念公園 Hiroshima Heiwa Kinen Kōen, eigentlich Friedensgedenkpark Hiroshima) ist eine etwas mehr als 12 Hektar große Grünfläche in der Stadtmitte von Hiroshima in Japan. Der Park ist ein Erinnerungsort mit über 70 Monumenten, Einrichtungen, Statuetten und Gedenksteinen, die den direkten und indirekten Opfern des Atombombenangriffs vom 6. August 1945 gewidmet sind.",
+  "img": {
+   "src": "img/sights/peacepark.jpg",
+   "file": "Hiroshima_Peace_Memorial_Park_1988.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hiroshima_Peace_Memorial_Park_1988.jpg",
+   "license": "Attribution",
+   "author": "retouch: M9106TB"
+  }
+ },
+ "kinkakuji": {
+  "title": "Kinkaku-ji",
+  "url": "https://de.wikipedia.org/wiki/Kinkaku-ji",
+  "extract": "Kinkaku-ji (japanisch 金閣寺, dt. „Goldener-Pavillon-Tempel“), eigentlich Rokuon-ji (鹿苑寺, dt. „Rehgarten-Tempel“), ist ein buddhistischer Tempel im Nordwesten der japanischen Stadt Kyōto.\nBekannt ist die Tempelanlage für die Shariden (舎利殿, „Reliquienhalle“), deren obere Stockwerke vollständig mit Blattgold überzogen sind und die daher als Kinkaku (金閣), „Goldener Pavillon“, bezeichnet wird. Wegen der Bekanntheit des Pavillons wird heutzutage für die gesamte Anlage der Name Kinkaku-ji verwendet.",
+  "img": {
+   "src": "img/sights/kinkakuji.jpg",
+   "file": "Kinkaku-ji_Gold_Pavilion_close-up.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kinkaku-ji_Gold_Pavilion_close-up.jpg",
+   "license": "CC BY-SA 2.5",
+   "author": "Rdsmith4"
+  }
+ },
+ "fushimi": {
+  "title": "Fushimi Inari-Taisha",
+  "url": "https://de.wikipedia.org/wiki/Fushimi_Inari-Taisha",
+  "extract": "Der Fushimi Inari-Taisha (jap. 伏見稲荷大社, auch bekannt unter dem Namen Oinari-san) ist ein Shintō-Schrein im Stadtbezirk Fushimi der Stadt Kyōto.\nEr ist dem Kami Inari gewidmet und ist der Hauptschrein etwa eines Drittels aller Inari-Schreine in Japan. Er gehört zu den ältesten und bekanntesten Shintō-Schreinen in Kyōto. Darüber hinaus zählt er auch die meisten Besucher aller Shintō-Schreine in Japan, besonders zu Neujahr (vgl. Hatsumōde) und zum uma no hi im Februar, dem japanischen Tag des Pferdes, an dem der Schrein seit 708 das – von allen Inari-Schreinen begangene – Hatsu-uma-matsuri ausrichtet. Im Fushimi Inari-Taisha heißt es allerdings Hatsu-uma-tai-sha und dauert volle 21 Tage.\nBesonders bekannt sind die Alleen aus Tausenden von orangen Torii auf dem Gelände des Fushimi Inari-Taisha, welche alle Spenden von Personen, Familien oder Unternehmen sind.",
+  "img": {
+   "src": "img/sights/fushimi.jpg",
+   "file": "KyotoFushimiInariLarge.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:KyotoFushimiInariLarge.jpg",
+   "license": "CC BY-SA 3.0",
+   "author": "Paul Vlaar"
+  }
+ },
+ "gion": {
+  "title": "Gion (Kyōto)",
+  "url": "https://de.wikipedia.org/wiki/Gion_(Ky%C5%8Dto)",
+  "extract": "Gion (japanisch 祇園) ist eines der historischen Viertel des Stadtbezirks Higashiyama der Stadt Kyoto in Japan.\nUrsprünglich entstand das Viertel in der Sengoku-Zeit für Pilger und Reisende, die der Yasaka-Schrein anzog. Während der Edo-Zeit entwickelte sich Gion zu einem Zentrum kultivierter Unterhaltung. Teehäuser, Tanz, Shamisen und Koto-Musik prägten damals den Alltag. Langsam entwickelte sich Gion zu dem bekanntesten der fünf Geisha-Viertel von Kyoto. Das Viertel besteht aus den Hanamachis Gion Kobu und Gion Higashi, in denen sich heute nur noch wenige Okiyas befinden. Miyagawachō im Süden Gions, Pontochō am Westufer des Kamo und das älteste Viertel Kamishichiken sind weitere traditionelle Geisha-Viertel von Kyoto.",
+  "img": {
+   "src": "img/sights/gion.jpg",
+   "file": "Yasaka-Schrein_Kyoto.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasaka-Schrein_Kyoto.jpg",
+   "license": "CC BY 4.0",
+   "author": "Piet Parkiet"
+  }
+ },
+ "meiji": {
+  "title": "Meiji-Schrein",
+  "url": "https://de.wikipedia.org/wiki/Meiji-Schrein",
+  "extract": "Meiji-jingū (japanisch 明治神宮 Meiji-jingū), gelegen im Tokioter Stadtbezirk Shibuya in Japan nahe dem Bahnhof Harajuku, ist der Shintō-Schrein, der den Seelen des Meiji-tennō und seiner Frau Shōken-kōtaigo gewidmet ist. Begraben ist der Meiji-tennō hingegen auf dem Fushimi-momoyama im Süden von Kyoto. Der Schrein gehört zu den Chokusaisha.",
+  "img": {
+   "src": "img/sights/meiji.jpg",
+   "file": "Courtyard_of_Meiji_Shrine_20190717.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Courtyard_of_Meiji_Shrine_20190717.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Tokuzo in Edomura"
+  }
+ },
+ "shibuya": {
+  "title": "Shibuya Crossing",
+  "url": "https://de.wikipedia.org/wiki/Shibuya_Crossing",
+  "extract": "Die Shibuya Crossing (englische Bezeichnung für japanisch 渋谷スクランブル交差点 Hepburn Shibuya sukuranburu kōsaten, dt. etwa „Scramble-Kreuzung Shibuya“) ist eine Straßenkreuzung im Stadtteil Shibuya (der Adresse nach eigentlich Dōgenzaka/Udagawachō/Jinnan) des Bezirks Shibuya in Tokio. Sie befindet sich vor dem Hachikō-Ausgang des Bahnhof Shibuya und verfügt mit etwa 2500 gleichzeitig die Straße überquerenden Personen über die meistfrequentierte Querungsanlage der Welt.\nDie Kreuzung ist von Hochhäusern umgeben, darunter an der südöstlichen Seite das Shibuya Scramble Square, dessen Name auf die Kreuzung Bezug nimmt.",
+  "img": {
+   "src": "img/sights/shibuya.jpg",
+   "file": "2019_Shibuya_Crossing_-_Shibuya_Scramble_Square_-_SHIBUYA_SKY_1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019_Shibuya_Crossing_-_Shibuya_Scramble_Square_-_SHIBUYA_SKY_1.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Kakidai"
+  }
+ },
+ "sensoji": {
+  "title": "Sensō-ji",
+  "url": "https://de.wikipedia.org/wiki/Sens%C5%8D-ji",
+  "extract": "Sensō-ji (japanisch 浅草寺), bei anderer Lesung der Zeichen auch Asakusa-dera, ist ein buddhistischer Tempel in Asakusa, Tokio. Sein formeller Tempelname ist Kinryūzan (jap. 金龍山). Es ist Tokios ältester und bedeutendster Tempel.",
+  "img": {
+   "src": "img/sights/sensoji.jpg",
+   "file": "Sensoji_Temple_(40909716384).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sensoji_Temple_(40909716384).jpg",
+   "license": "CC BY 2.0",
+   "author": "Ajay Suresh from New York, NY, USA"
+  }
+ },
+ "daibutsu": {
+  "title": "Kōtoku-in",
+  "url": "https://de.wikipedia.org/wiki/K%C5%8Dtoku-in",
+  "extract": "Der Kōtoku-in (jap. 高徳院) ist ein buddhistischer Tempel in der japanischen Stadt Kamakura. Er beherbergt den Großen Buddha (jap. 大仏 daibutsu), eine der bedeutendsten Darstellungen des Buddha Amitabha (jap. Amida).",
+  "img": {
+   "src": "img/sights/daibutsu.jpg",
+   "file": "Kamakura_Budda_Daibutsu_front_1885.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kamakura_Budda_Daibutsu_front_1885.jpg",
+   "license": "CC BY-SA 3.0",
+   "author": "Dirk Beyer"
+  }
  }
 }
