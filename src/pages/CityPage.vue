@@ -57,8 +57,18 @@
       <div class="small-note">Zusammengefasst aus Reiseportalen und Reiseführern (Stand Dezember 2026). Öffnungszeiten und Preise vor Ort prüfen.</div>
     </div>
 
-    <div class="card" v-if="t">
-      <h3>🏆 Tripadvisor Top 10</h3>
+    <div class="card" v-if="city.free">
+      <h3>🗓️ Vorschläge für die freie Zeit</h3>
+      <div class="rec" v-for="f in city.free" :key="f.slot">
+        <div class="rec-t">{{ f.slot }}</div>
+        <div class="rec-x">{{ f.what }}</div>
+        <div class="rec-s">Anreise: {{ f.how }} · Zeit: {{ f.time }}</div>
+      </div>
+      <div class="small-note">Rangfolge aus Tripadvisor, Anreise und Zeitbedarf sind Einschätzungen. Öffnungs- und Schließtage vorab prüfen (z. B. Shinjuku Gyoen meist montags zu).</div>
+    </div>
+
+    <div class="card" v-for="t in tSets" :key="t.title || 'x'">
+      <h3>🏆 Tripadvisor Top 10<span v-if="t.title"> – {{ t.title }}</span></h3>
       <div class="small-note" style="margin:0 0 8px">Stand {{ t.date }} · ✔ = bereits im Marco-Polo-Programm. {{ t.note }} Preise stammen oft nur aus einzelnen Bewertungen, bitte prüfen.</div>
       <div class="ta" v-for="it in t.items" :key="it.rank" :class="{ prog: it.prog }">
         <div class="ta-head">
@@ -108,7 +118,7 @@ const props = defineProps({ f7route: Object });
 const base = import.meta.env.BASE_URL;
 const city = cityById[props.f7route.params.id] || cityById.hiroshima;
 const w = wiki[city.wiki];
-const t = ta[city.id] || null;
+const tSets = [city.id, ...(city.taExtra || [])].map(k => ta[k]).filter(Boolean);
 const cityDays = days.filter(d => city.days.includes(d.id));
 const extras = (city.extras || []).map(e => ({ ...e, w: wiki[e.wiki] }));
 // Kartenbild: der Tag, an dem der Aufenthalt am meisten "vor Ort" ist

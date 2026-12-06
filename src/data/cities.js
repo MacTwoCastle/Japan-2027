@@ -96,8 +96,14 @@ export const cities = [
     own: []
   },
   {
-    id: 'tokyo', station: 'tokyo', wiki: 'tokyo', days: [9, 10, 11, 12], nights: 'Nacht 8–10 (27.–30. Mai)',
+    id: 'tokyo', station: 'tokyo', wiki: 'tokyo', days: [9, 10, 11, 12], taExtra: ['kamakura'], nights: 'Nacht 8–10 (27.–30. Mai)',
     tagline: 'Metropole zwischen Tradition und Neon',
+
+    free: [
+      { slot: 'Freier Nachmittag (Fr 28. Mai)', what: 'Shinjuku Gyoen, danach die kostenlose Aussichtsplattform im Rathaus (Tochō)', how: 'Gyoen: U-Bahn Shinjuku-gyoemmae oder ca. 10 Min. zu Fuß ab Shinjuku. Tochō: Station Tochōmae oder 10–15 Min. ab Shinjuku-West', time: 'ca. 4 Std. insgesamt' },
+      { slot: 'Abend Do 27. Mai', what: 'teamLab Planets (Zeitfenster-Ticket vorab buchen), alternativ Twenty Eight Bar', how: 'Yurikamome bis Shin-Toyosu, wenige Minuten zu Fuß', time: '2,5–3 Std. plus Anreise' },
+      { slot: 'Abend Fr 28. Mai', what: 'Skytree bei klarem Wetter, sonst Akihabara', how: 'Skytree: Station Oshiage. Akihabara: JR Yamanote oder Hibiya-Linie', time: 'Skytree 1,5–2 Std., Akihabara ca. 2 Std.' }
+    ],
     extras: [
       { wiki: 'kamakura', title: 'Kamakura', blurb: 'Zwischenstopp am 27. Mai: große Buddhastatue und relaxte Surferstadt am Meer.' }
     ],

@@ -71,4 +71,74 @@ export const ta = {
     ]
   }
 };
+
+ta.tokyo = {
+  title: 'Tokio', date: D,
+  list: base + 'Attractions-g298184-Activities-Tokyo_Tokyo_Prefecture_Kanto.html',
+  note: 'Es wurde nur die Übersichtsseite ausgewertet, daher fehlen oft Dauer, Eintritt und Öffnungszeiten.',
+  items: [
+    { rank: 1, name: 'Senso-ji (Asakusa)', prog: true, rating: '4,4', count: '9.906', fee: 'kostenlos', url: 'Attraction_Review-g14134311-d320447-Reviews-Senso_ji_Temple-Asakusa_Taito_Tokyo_Tokyo_Prefecture_Kanto.html',
+      tips: ['Früh am Morgen kommen, mittags sehr voll und heiß.', 'Die Nakamise-Straße ist ein Engpass; Wasser und etwas Bargeld mitnehmen.'] },
+    { rank: 2, name: 'Shinjuku Gyoen (Garten)', rating: '4,6', count: '6.393', url: 'Attraction_Review-g1066457-d479258-Reviews-Shinjuku_Gyoen_National_Garden-Shinjuku_Tokyo_Tokyo_Prefecture_Kanto.html',
+      tips: ['Ruhige Gärten und ein Teehaus; auf der Seite stehen keine Erfahrungstipps.'] },
+    { rank: 3, name: 'teamLab Planets TOKYO', rating: '4,3', count: '5.928', dur: 'ca. 3 Std. (aus einer Bewertung)', url: 'Attraction_Review-g14134359-d14951238-Reviews-TeamLab_Planets_TOKYO-Toyosu_Koto_Tokyo_Tokyo_Prefecture_Kanto.html',
+      tips: ['Wasserbereich und „Athletics Forest“ werden besonders gelobt.', 'Abends etwas leerer; an den Schließfächern am Eingang wird es eng.'] },
+    { rank: 4, name: 'Meiji-Schrein', prog: true, rating: '4,4', count: '8.518', fee: 'kostenlos', url: 'Attraction_Review-g1066456-d1373780-Reviews-Meiji_Jingu_Shrine-Shibuya_Tokyo_Tokyo_Prefecture_Kanto.html',
+      tips: ['Waldweg und Anlage sind voll, auch an den Fotospots gibt es Schlangen.', 'Beste Anreise über den Bahnhof Harajuku.'] },
+    { rank: 5, name: 'Tokyo Tower', rating: '4,2', count: '8.574', url: 'Attraction_Review-g14129730-d320047-Reviews-Tokyo_Tower-Shibakoen_Minato_Tokyo_Tokyo_Prefecture_Kanto.html',
+      tips: ['Auf der Seite nur eine Beschwerde (Personal, Souvenirfoto) – wenig aussagekräftig.'] },
+    { rank: 6, name: 'Akihabara', rating: '4,2', count: '4.583', fee: 'kostenlos', url: 'Attraction_Review-g1066443-d321038-Reviews-Akihabara-Chiyoda_Tokyo_Tokyo_Prefecture_Kanto.html',
+      tips: ['Anime, Elektronik, Spielhallen, Themencafés (nur Kurzbeschreibung, keine Erfahrungstipps).'] },
+    { rank: 7, name: 'Shibuya Crossing', prog: true, rating: '4,2', count: '7.938', fee: 'kostenlos', url: 'Attraction_Review-g1066456-d4403399-Reviews-Shibuya_Crossing-Shibuya_Tokyo_Tokyo_Prefecture_Kanto.html',
+      tips: ['Gegen 9 Uhr ruhiger, am frühen Abend leuchten die Werbetafeln, dann ist am meisten los.', 'Blick von oben: Starbucks im QFRONT. Eine günstigere Alternative zu Shibuya Sky soll das Café im 3. Stock sein.'] },
+    { rank: 8, name: 'Ueno-Park (mit Nationalmuseum)', prog: true, rating: '4,3', count: '5.416', fee: 'kostenlos', url: 'Attraction_Review-g14134278-d320441-Reviews-Ueno_Park-Uenokoen_Taito_Tokyo_Tokyo_Prefecture_Kanto.html',
+      tips: ['Tempel, Museen, Spazierwege. Das Nationalmuseum im Park steht selbst auf Rang 12 (4,3 / 2.622).'] },
+    { rank: 9, name: 'Asakusa', prog: true, rating: '4,4', count: '6.220', fee: 'kostenlos', url: 'Attraction_Review-g14134311-d321129-Reviews-Asakusa-Asakusa_Taito_Tokyo_Tokyo_Prefecture_Kanto.html',
+      tips: ['Vom Hop-on-Hop-off-Bus raten Bewertungen ab (teils über eine Stunde Wartezeit).', 'Ein Mehrtagesticket für die U-Bahn kann sich lohnen, weil jede Linie einzeln kostet.'] },
+    { rank: 10, name: 'Tokyo Skytree', rating: '4,2', count: '8.642', url: 'Attraction_Review-g14134337-d1872416-Reviews-Tokyo_Skytree-Oshiage_Sumida_Tokyo_Tokyo_Prefecture_Kanto.html',
+      tips: ['Nur an klaren Tagen hingehen, bei Dunst sieht man wenig. Zeitfenster vorab buchen.'] }
+  ],
+  critic: [
+    'Bei den großen Zielen (Senso-ji, Meiji, Nationalmuseum) überall Menschenmengen und Schlangen.',
+    'Hitze bei Besuchen zur Mittagszeit.',
+    'Kaiserpalast: Gebäude nicht zugänglich, nur die Gärten.',
+    'Shibuya Sky: laut einer Bewertung teuer, oft ausgebucht und schlecht organisiert.',
+    'Takeshita-dori ist nicht unter den Top 12 – das Programm besucht es trotzdem.'
+  ]
+};
+
+ta.kamakura = {
+  title: 'Kamakura', date: D,
+  list: base + 'Attractions-g303156-Activities-Kamakura_Kanagawa_Prefecture_Kanto.html',
+  note: 'Viele Bewertungen sind von 2017–2020, also älter. Nur die Übersichtsseite wurde ausgewertet.',
+  items: [
+    { rank: 1, name: 'Kotoku-in – Großer Buddha', prog: true, rating: '4,3', count: '3.153', url: 'Attraction_Review-g303156-d319975-Reviews-Kotoku_in_Great_Buddha_of_Kamakura-Kamakura_Kanagawa_Prefecture_Kanto.html',
+      tips: ['Sehr voll; das Innere der Statue kostet extra.', 'Einer der Wanderwege beginnt oder endet hier.'] },
+    { rank: 2, name: 'Hasedera', rating: '4,5', count: '1.789', url: 'Attraction_Review-g303156-d319981-Reviews-Hasedera_Temple-Kamakura_Kanagawa_Prefecture_Kanto.html',
+      tips: ['Meerblick, Gärten und Höhlen (Kurzbeschreibung). Nur wenige Minuten vom Großen Buddha.'] },
+    { rank: 3, name: 'Tsurugaoka Hachimangu', rating: '4,2', count: '1.650', fee: 'kostenlos', url: 'Attraction_Review-g303156-d1311146-Reviews-Tsurugaoka_Hachimangu_Shrine-Kamakura_Kanagawa_Prefecture_Kanto.html',
+      tips: ['Am Sonntag voll; dafür oft Zeremonien von Einheimischen zu sehen.'] },
+    { rank: 4, name: 'Hōkoku-ji (Bambustempel)', rating: '4,4', count: '726', url: 'Attraction_Review-g303156-d1311119-Reviews-Hokoku_ji_Temple-Kamakura_Kanagawa_Prefecture_Kanto.html',
+      tips: ['Der Bambuswald ist das Highlight. Matcha im Teehaus gleich mit dem Eintritt kaufen.'] },
+    { rank: 5, name: 'Komachi-dori', rating: '3,9', count: '998', fee: 'kostenlos', hours: 'Läden ab ca. 10 Uhr', url: 'Attraction_Review-g303156-d1755776-Reviews-Kamakura_Komachidori-Kamakura_Kanagawa_Prefecture_Kanto.html',
+      tips: ['Erst den Schrein besuchen, dann die Straße hinuntergehen; gut für Streetfood zu Mittag.'] },
+    { rank: 6, name: 'Kencho-ji', rating: '4,4', count: '550', url: 'Attraction_Review-g303156-d319984-Reviews-Kencho_ji_Temple-Kamakura_Kanagawa_Prefecture_Kanto.html',
+      tips: ['Ruhiger als die Ziele in Bahnhofsnähe; zum oberen Teil bergauf, bequeme Schuhe.'] },
+    { rank: 7, name: 'Wanderwege (Hiking Trails)', rating: '4,4', count: '297', fee: 'kostenlos', url: 'Attraction_Review-g303156-d320001-Reviews-Kamakura_Hiking_Trails-Kamakura_Kanagawa_Prefecture_Kanto.html',
+      tips: ['Ruhige Waldwege mit Aussicht, einer verbindet sich mit der Gegend am Großen Buddha.'] },
+    { rank: 8, name: 'Shichirigahama Beach', rating: '4,1', count: '189', fee: 'kostenlos', url: 'Attraction_Review-g303156-d3751619-Reviews-Shichirigahama_Beach-Kamakura_Kanagawa_Prefecture_Kanto.html',
+      tips: ['Eher Surferstrand als Badestrand; Küstenspaziergang lohnt.'] },
+    { rank: 9, name: 'Engaku-ji', rating: '4,3', count: '511', url: 'Attraction_Review-g303156-d1311082-Reviews-Engaku_ji-Kamakura_Kanagawa_Prefecture_Kanto.html',
+      tips: ['Direkt am Bahnhof Kita-Kamakura, eine Station vor Kamakura; einige Treppen, deutsche Broschüren am Eingang.'] },
+    { rank: 10, name: 'Meigetsuin (Hortensientempel)', rating: '4,2', count: '439', url: 'Attraction_Review-g303156-d1311078-Reviews-Meigetsuin_Hydrangea_Temple-Kamakura_Kanagawa_Prefecture_Kanto.html',
+      tips: ['Zur Hortensienblüte sehr voll.'] }
+  ],
+  critic: [
+    'Großer Andrang am Großen Buddha und am Wochenende. Der 27. Mai 2027 ist ein Donnerstag.',
+    'Komachi-dori wirkt auf manche wie eine austauschbare Einkaufsstraße.',
+    'Steile, rutschige Wege (z. B. Sasuke-Inari-Schrein) – nichts für Regentage.',
+    'Die Enoden-Bahn ist meist überfüllt; Reisebusgruppen nehmen ruhigen Tempeln den Reiz – früh oder werktags hingehen.'
+  ]
+};
+
 export const taUrl = it => base + it.url;

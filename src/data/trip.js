@@ -177,7 +177,9 @@ export const days = [
     ],
     tips: [
       'Für die Bar den Dresscode vorab beim Scout erfragen',
-      'Tokio hat riesige Bahnhöfe – Ausgangsnummer zum Hotel notieren'
+      'Tokio hat riesige Bahnhöfe – Ausgangsnummer zum Hotel notieren',
+      'Kamakura am Donnerstag: weniger los als am Wochenende. Großer Buddha und Hasedera liegen nur wenige Minuten auseinander',
+      'Vorschlag freier Abend: teamLab Planets (Zeitfenster-Ticket vorab buchen) oder die Bar mit Aussicht'
     ],
     overnight: 'Tokio (Nacht 1 von 3)', map: 'Kotoku-in Kamakura'
   },
@@ -196,7 +198,9 @@ export const days = [
     tips: [
       'Zur Stoßzeit ist die U-Bahn extrem voll – Rucksack vorn tragen',
       'In Bahnen nicht telefonieren, Handy auf lautlos',
-      'Öffentliche Mülleimer sind selten – Abfall oft mitnehmen'
+      'Öffentliche Mülleimer sind selten – Abfall oft mitnehmen',
+      'Sicht auf die Kreuzung: Starbucks im QFRONT, Café im 3. Stock soll günstiger als Shibuya Sky sein',
+      'Vorschlag freier Nachmittag: Shinjuku Gyoen und kostenlose Aussichtsplattform im Rathaus; Abend: Skytree (nur bei klarer Sicht) oder Akihabara'
     ],
     overnight: 'Tokio (Nacht 2 von 3)', map: 'Shibuya Crossing'
   },
