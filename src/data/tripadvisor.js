@@ -142,6 +142,34 @@ ta.kamakura = {
 };
 
 Object.assign(ta, {
+  kyoto: {
+    date: D, title: 'Kyoto',
+    list: base + 'Attractions-g298564-Activities-Kyoto_Kyoto_Prefecture_Kinki.html',
+    note: 'Vier Programmpunkte sind in den Top 10. Knapp dahinter: Eikan-dō (Rang 11) und Sannenzaka (Rang 12). Die Detailseiten ordnen anders als die Übersicht (z. B. Arashiyama nur Nr. 39). Öffnungszeiten von den Detailseiten gelten nur für den Tag des Abrufs, einen Ruhetag nennt keine Seite.',
+    items: [
+      { rank: 1, name: 'Fushimi Inari-Taisha', prog: true, rating: '4,6', count: '25.262', dur: '1–2 Std.', fee: 'kostenlos', hours: 'rund um die Uhr', url: 'Attraction_Review-g298564-d321456-Reviews-Fushimi_Inari_taisha_Shrine-Kyoto_Kyoto_Prefecture_Kinki.html',
+        tips: ['Sehr früh (ab ca. 6:30 Uhr) oder abends hingehen, mit Laternen ist es deutlich leerer. Erst weit oben wird es ruhig.', 'Der volle Rundweg dauert laut einer Bewertung ca. 90 Min.; leichte Kleidung, keine Jeans.'] },
+      { rank: 2, name: 'Kinkaku-ji (Goldener Pavillon)', prog: true, rating: '4,5', count: '17.591', dur: '1–2 Std. (Tripadvisor); 45–60 Min. (Einschätzung)', fee: '¥500 (laut Bewertungen)', hours: '9–17 Uhr', url: 'Attraction_Review-g298564-d321400-Reviews-Kinkakuji_Temple-Kyoto_Kyoto_Prefecture_Kinki.html',
+        tips: ['Der Weg führt nur in eine Richtung: Fotos sofort machen. Den Pavillon kann man nicht betreten.', 'Früh kommen, sonst sehr voll. 45–60 Min. reichen meist.'] },
+      { rank: 3, name: 'Kiyomizu-dera', rating: '4,4', count: '11.873', dur: '1–2 Std.', fee: 'Gelände frei, Veranda ¥500 (laut Bewertungen)', hours: '6–18 Uhr', url: 'Attraction_Review-g298564-d321401-Reviews-Kiyomizu_dera_Temple-Kyoto_Kyoto_Prefecture_Kinki.html',
+        tips: ['Gegen 7 Uhr ist es noch erträglich, danach wird es schnell voll.', 'Steiler Anstieg, bei Regen mühsam: gute Schuhe tragen.'] },
+      { rank: 4, name: 'Samurai Ninja Museum', rating: '4,7', count: '2.405', dur: '1–2 Std.', hours: '9:30–19:30', url: 'Attraction_Review-g298564-d13551788-Reviews-Samurai_Ninja_Museum_With_Experience-Kyoto_Kyoto_Prefecture_Kinki.html',
+        tips: ['Liegt zwischen Nishiki-Markt und Gion.', 'Die 4,7 Sterne bewerten eher gebuchte Erlebnisse als das Museum (Einschätzung); nur bei gezieltem Interesse.'] },
+      { rank: 5, name: 'Arashiyama', rating: '4,4', count: '6.894', dur: 'halber Tag', fee: 'kostenlos', url: 'Attraction_Review-g298564-d545940-Reviews-Arashiyama-Kyoto_Kyoto_Prefecture_Kinki.html',
+        tips: ['Ab ca. 10 Uhr kommen die Massen; ein Bewerter startete um 6:30 Uhr im Bambuswald.', 'Der Bambusweg ist 800–900 m lang; der hintere Teil ist schöner als die ersten 500 m.', 'Bewährte Runde: Bambuswald, Tenryū-ji, Togetsukyō-Brücke, Affenpark.'] },
+      { rank: 6, name: 'Burg Nijō', rating: '4,3', count: '7.231', fee: '¥1.300, Honmaru-Palast +¥1.000 (laut Bewertungen)', hours: '8:45–17 Uhr', url: 'Attraction_Review-g298564-d321408-Reviews-Nijo_Castle-Kyoto_Kyoto_Prefecture_Kinki.html',
+        tips: ['Anlage und Gärten werden gelobt; sonst keine Praxistipps.'] },
+      { rank: 7, name: 'Gion', prog: true, rating: '4,3', count: '7.395', fee: 'kostenlos', url: 'Attraction_Review-g298564-d321451-Reviews-Gion-Kyoto_Kyoto_Prefecture_Kinki.html',
+        tips: ['Am frühen Abend sieht man mit etwas Glück Geishas und Maikos auf dem Weg zur Arbeit.'] },
+      { rank: 8, name: 'Nishiki-Markt', prog: true, rating: '4,2', count: '5.764', fee: 'kostenlos', url: 'Attraction_Review-g298564-d554672-Reviews-Nishiki_Market-Kyoto_Kyoto_Prefecture_Kinki.html',
+        tips: ['Teuer und touristisch, aber viele Spezialitäten an einem Ort.', 'Der Food Court mit den bunten Fenstern liegt gegenüber dem Tenmangu-Schrein am Ende des Markts.'] },
+      { rank: 9, name: 'Sanjūsangen-dō', rating: '4,6', count: '4.042', url: 'Attraction_Review-g298564-d321411-Reviews-Sanjusangendo_Temple-Kyoto_Kyoto_Prefecture_Kinki.html',
+        tips: ['Keine Bewertung auf der Seite; laut KI-Beschreibung 1.001 Kannon-Statuen in einer Halle.'] },
+      { rank: 10, name: 'Monkey Park Iwatayama', rating: '4,4', count: '2.780', fee: '¥800 (laut Bewertungen)', hours: '9–16 Uhr', url: 'Attraction_Review-g298564-d665440-Reviews-Monkey_Park_Iwatayama-Kyoto_Kyoto_Prefecture_Kinki.html',
+        tips: ['Ca. 20 Min. steiler Aufstieg (ca. 1 km, rund 150 Höhenmeter); feste Schuhe.', 'Die Futterhütte (¥100) ist überfüllt und verzichtbar.'] }
+    ],
+    critic: ['Menschenmassen bei Kinkaku-ji, Kiyomizu-dera, Fushimi Inari tagsüber und in Arashiyama nach 10 Uhr.', 'Nishiki ist teuer und wenig authentisch.', 'Monkey Park: steiler Weg, Treppen teils kaputt.', 'Touristenfallen: Sagano Romantic Train (nur Felswand, zu schnell, voll), Bananen-Hütte im Affenpark, Arashiyama zur Mittagszeit und die abendliche Lichtinstallation dort.']
+  },
   koya: {
     date: D, title: 'Koya-san',
     list: base + 'Attractions-g1121341-Activities-Koya_cho_Ito_gun_Wakayama_Prefecture_Kinki.html',

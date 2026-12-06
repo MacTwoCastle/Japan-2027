@@ -110,7 +110,14 @@ export const cities = [
       { title: 'Nishiki-Markt', text: '„Kyotos Küche“: enge Marktgasse mit über 100 kleinen Läden und Ständen. Bargeld mitnehmen, viele Stände nehmen keine Karte.', src: { name: 'Lonely Planet / Reiseberichte', url: 'https://lonelyplanet.com/articles/best-things-to-do-in-kyoto' } },
       { title: 'Gion & Higashiyama', text: 'Die Altstadtgassen im südlichen Higashiyama gehören zu den am besten erhaltenen der Stadt.', src: { name: 'Lonely Planet Kyoto', url: 'https://www.lonelyplanet.com/japan/kansai/kyoto/attractions' } }
     ],
-    own: []
+    own: [],
+    free: [
+      { slot: 'Arashiyama (wenn Zeit bleibt)', what: 'Bambuswald, Tenryū-ji, Togetsukyō-Brücke, optional Affenpark. Am ruhigsten früh am Morgen (vor 10 Uhr). Nach der Tagesordnung von Tag 8 wohl nur teilweise machbar, mit dem Scout klären.', how: 'JR Sagano-Linie ab Kyoto Station bis Saga-Arashiyama', time: '3,5–5 Std.' },
+      { slot: 'Kiyomizu-dera mit Sannenzaka', what: 'Hölzerne Bühne über der Stadt, danach durch die Gassen Ninenzaka und Sannenzaka Richtung Gion. Frühmorgens oder am späten Nachmittag ruhiger. Steiler Anstieg, gute Schuhe.', how: 'Keihan-Bahn bis Kiyomizu-Gojō, dann ca. 20 Min. bergauf (oder Bus 206 bis Gojōzaka)', time: '2–2,5 Std.' },
+      { slot: 'Sanjūsangen-dō', what: 'Halle mit 1.001 Kannon-Statuen, ein kurzer Stopp, gut mit Kiyomizu-dera zu kombinieren.', how: 'Keihan-Bahn bis Shichijō, ca. 7 Min. zu Fuß', time: '45–60 Min.' },
+      { slot: 'Eikan-dō und Philosophenweg', what: 'Ruhige Alternative zu Arashiyama. Tripadvisor führt Eikan-dō knapp hinter den Top 10 (4,7 Sterne).', how: 'Bus 5 bis Nanzenji/Eikandō-michi oder U-Bahn bis Keage, ca. 15 Min. zu Fuß', time: '60–90 Min. plus Weg' },
+      { slot: 'Burg Nijō', what: 'Falls Arashiyama zu weit ist. Anlage und Gärten werden gelobt.', how: 'U-Bahn Tōzai-Linie bis Nijōjō-mae', time: '1,5–2 Std.' }
+    ]
   },
   {
     id: 'tokyo', station: 'tokyo', wiki: 'tokyo', days: [9, 10, 11, 12], taExtra: ['kamakura'], nights: 'Nacht 8–10 (27.–30. Mai)',
