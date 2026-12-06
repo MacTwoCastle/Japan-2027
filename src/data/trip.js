@@ -328,6 +328,7 @@ export const checklists = [
     items: [
       { t: 'Reisepässe prüfen (gültig, Name = Ticket)', done: true },
       'Allergien/Kostwünsche melden (bis ca. 14.04.2027)',
+      'Restzahlung überweisen (spätestens bis 05.05.2027)',
       'Reise-Krankenversicherung prüfen',
       'Kreditkarte/Girokarte für Ausland freischalten',
       'Yen-Bargeld oder Abhebung planen',
